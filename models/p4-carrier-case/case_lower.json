@@ -443,19 +443,6 @@
    }
   },
   {
-   "command": "sketch.rectangle.two_point",
-   "params": {
-    "p0": [
-     17,
-     -72
-    ],
-    "p1": [
-     33,
-     -57
-    ]
-   }
-  },
-  {
    "command": "sketch.finish",
    "params": {}
   },
@@ -962,6 +949,113 @@
     "distance": 62,
     "direction": "positive",
     "operation": "cut"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "BoardPosts"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     17.5,
+     -78.5
+    ],
+    "diameter": 7
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     72.5,
+     -78.5
+    ],
+    "diameter": 7
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     17.5,
+     -8.5
+    ],
+    "diameter": 7
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     72.5,
+     -8.5
+    ],
+    "diameter": 7
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 14.5,
+    "direction": "positive",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     17.5,
+     14.5,
+     78.5
+    ],
+    "diameter": 2.5,
+    "depth": 6
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     72.5,
+     14.5,
+     78.5
+    ],
+    "diameter": 2.5,
+    "depth": 6
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     17.5,
+     14.5,
+     8.5
+    ],
+    "diameter": 2.5,
+    "depth": 6
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     72.5,
+     14.5,
+     8.5
+    ],
+    "diameter": 2.5,
+    "depth": 6
    }
   }
  ]

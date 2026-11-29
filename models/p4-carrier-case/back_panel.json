@@ -35,47 +35,20 @@
    "command": "sketch.create",
    "params": {
     "plane": "XY",
-    "name": "Standoffs"
+    "name": "RJ45Window"
    }
   },
   {
-   "command": "sketch.circle.center",
+   "command": "sketch.rectangle.two_point",
    "params": {
-    "center": [
-     6,
-     17.5
+    "p0": [
+     50.5,
+     20.5
     ],
-    "diameter": 7
-   }
-  },
-  {
-   "command": "sketch.circle.center",
-   "params": {
-    "center": [
-     84,
-     17.5
-    ],
-    "diameter": 7
-   }
-  },
-  {
-   "command": "sketch.circle.center",
-   "params": {
-    "center": [
-     6,
-     72.5
-    ],
-    "diameter": 7
-   }
-  },
-  {
-   "command": "sketch.circle.center",
-   "params": {
-    "center": [
-     84,
-     72.5
-    ],
-    "diameter": 7
+    "p1": [
+     65.5,
+     33.5
+    ]
    }
   },
   {
@@ -85,65 +58,7 @@
   {
    "command": "solid.extrude",
    "params": {
-    "distance": 15,
-    "operation": "join"
-   }
-  },
-  {
-   "command": "sketch.create",
-   "params": {
-    "plane": "XY",
-    "name": "Pilots"
-   }
-  },
-  {
-   "command": "sketch.circle.center",
-   "params": {
-    "center": [
-     6,
-     17.5
-    ],
-    "diameter": 2.5
-   }
-  },
-  {
-   "command": "sketch.circle.center",
-   "params": {
-    "center": [
-     84,
-     17.5
-    ],
-    "diameter": 2.5
-   }
-  },
-  {
-   "command": "sketch.circle.center",
-   "params": {
-    "center": [
-     6,
-     72.5
-    ],
-    "diameter": 2.5
-   }
-  },
-  {
-   "command": "sketch.circle.center",
-   "params": {
-    "center": [
-     84,
-     72.5
-    ],
-    "diameter": 2.5
-   }
-  },
-  {
-   "command": "sketch.finish",
-   "params": {}
-  },
-  {
-   "command": "solid.extrude",
-   "params": {
-    "distance": 13,
+    "distance": 3.5,
     "operation": "cut"
    }
   }
