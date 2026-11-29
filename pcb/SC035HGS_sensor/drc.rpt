@@ -1,380 +1,228 @@
 ** Drc report for SC035HGS_sensor.kicad_pcb **
-** Created on 2026-11-30T01:58:10 **
+** Created on 2026-11-30T04:57:41 **
 ** Report includes: Errors, Warnings **
 
-** Found 96 DRC violations **
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0500 mm)
+** Found 65 DRC violations **
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0741 mm)
     Local override; error
-    @(13.4000 mm, 20.8000 mm): Track [XS_RC] on F.Cu, length 4.4000 mm
-    @(14.9200 mm, 20.5000 mm): Pad 1 [VREFH] of C14 on F.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0950 mm)
+    @(21.4390 mm, 19.6770 mm): Pad D1 [EXTCLK] of U1 on F.Cu
+    @(21.3500 mm, 19.9500 mm): Track [DVDD] on F.Cu, length 0.3467 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0696 mm)
     Local override; error
-    @(18.3500 mm, 21.6500 mm): Track [VREFN] on In2.Cu, length 3.1500 mm
-    @(16.6000 mm, 21.2800 mm): Via [GND] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0750 mm)
+    @(21.4390 mm, 20.2770 mm): Track [DVDD] on F.Cu, length 0.3389 mm
+    @(20.6390 mm, 20.2770 mm): Track [MD0P] on F.Cu, length 0.7317 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0693 mm)
     Local override; error
-    @(30.8500 mm, 10.8000 mm): Track [XO_OUT] on F.Cu, length 6.3700 mm
-    @(30.0500 mm, 13.8250 mm): Pad 2 [GND] of Y1 on F.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0600 mm)
+    @(21.1600 mm, 19.6600 mm): Track [DVDD] on F.Cu, length 0.9635 mm
+    @(20.6390 mm, 19.6770 mm): Track [SCL_1V8] on F.Cu, length 0.2401 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0991 mm)
     Local override; error
-    @(29.3600 mm, 24.0500 mm): Track [TRIG_1V8] on B.Cu, length 7.5200 mm
-    @(29.7200 mm, 21.3000 mm): Via [SCL_1V8] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0500 mm)
+    @(21.9000 mm, 19.4500 mm): Track [EXTCLK] on F.Cu, length 0.5139 mm
+    @(21.3500 mm, 19.9500 mm): Track [DVDD] on F.Cu, length 0.3467 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0510 mm)
     Local override; error
-    @(23.3000 mm, 19.0770 mm): Track [STROBE_1V8] on F.Cu, length 0.8230 mm
-    @(22.9500 mm, 19.5500 mm): Via [EXTCLK] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0880 mm)
+    @(20.0800 mm, 20.0000 mm): Via [DVDD] on F.Cu - B.Cu
+    @(20.5500 mm, 19.9000 mm): Track [SCL_1V8] on F.Cu, length 0.4904 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0923 mm)
     Local override; error
-    @(21.4390 mm, 19.0770 mm): Track [STROBE_1V8] on F.Cu, length 1.8610 mm
-    @(21.0600 mm, 19.1600 mm): Via [SDA_1V8] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0900 mm)
-    Local override; error
-    @(22.5600 mm, 19.5000 mm): Track [SDA_1V8] on B.Cu, length 0.4000 mm
-    @(22.9500 mm, 19.5500 mm): Via [EXTCLK] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0590 mm)
-    Local override; error
-    @(21.0600 mm, 19.5000 mm): Track [SDA_1V8] on B.Cu, length 1.5000 mm
-    @(20.9800 mm, 19.8500 mm): Via [GND] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0590 mm)
-    Local override; error
-    @(21.0600 mm, 19.1600 mm): Track [SDA_1V8] on B.Cu, length 0.3400 mm
-    @(20.9800 mm, 19.8500 mm): Via [GND] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0289 mm)
-    Local override; error
-    @(22.5600 mm, 19.9000 mm): Via [SDA_1V8] on F.Cu - B.Cu
-    @(22.6600 mm, 19.5600 mm): Track [EXTCLK] on F.Cu, length 1.2266 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0740 mm)
-    Local override; error
-    @(22.5600 mm, 19.9000 mm): Via [SDA_1V8] on F.Cu - B.Cu
-    @(22.9500 mm, 19.5500 mm): Via [EXTCLK] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0740 mm)
-    Local override; error
-    @(22.5600 mm, 19.9000 mm): Via [SDA_1V8] on F.Cu - B.Cu
-    @(22.9500 mm, 19.5500 mm): Via [EXTCLK] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0740 mm)
-    Local override; error
-    @(22.5600 mm, 19.9000 mm): Via [SDA_1V8] on F.Cu - B.Cu
-    @(22.9500 mm, 19.5500 mm): Via [EXTCLK] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0586 mm)
+    @(20.2390 mm, 19.3770 mm): Track [DVDD] on F.Cu, length 0.6000 mm
+    @(20.5500 mm, 19.9000 mm): Track [SCL_1V8] on F.Cu, length 0.4904 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0836 mm)
     Local override; error
     @(21.0600 mm, 19.1600 mm): Via [SDA_1V8] on F.Cu - B.Cu
     @(21.0390 mm, 18.7770 mm): Pad A2 [OTPPGM] of U1 on F.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0238 mm)
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0888 mm)
     Local override; error
-    @(17.5200 mm, 20.0800 mm): Via [VREF1] on F.Cu - B.Cu
-    @(19.0390 mm, 20.2770 mm): Track [VREFN1] on F.Cu, length 2.1238 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0660 mm)
+    @(22.3400 mm, 19.2000 mm): Track [SCL_1V8] on In2.Cu, length 0.7026 mm
+    @(22.6200 mm, 19.9000 mm): Via [SDA_1V8] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0900 mm)
     Local override; error
-    @(21.0390 mm, 19.3770 mm): Track [SDA_1V8] on F.Cu, length 0.2180 mm
-    @(21.3000 mm, 19.7400 mm): Track [DVDD] on F.Cu, length 0.2617 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0600 mm)
-    Local override; error
-    @(28.4380 mm, 32.9600 mm): Track [SCL_3V3] on F.Cu, length 2.8380 mm
-    @(26.7000 mm, 33.3200 mm): Via [SCL_1V8] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0650 mm)
-    Local override; error
-    @(17.5200 mm, 20.0800 mm): Via [VREF1] on F.Cu - B.Cu
-    @(18.2200 mm, 20.4200 mm): Track [VREFH] on In2.Cu, length 3.3200 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0750 mm)
-    Local override; error
-    @(22.9500 mm, 21.6000 mm): Track [SCL_1V8] on B.Cu, length 1.0000 mm
-    @(22.6000 mm, 21.9000 mm): Via [DVDD] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0600 mm)
-    Local override; error
-    @(29.7200 mm, 19.3000 mm): Via [SCL_1V8] on F.Cu - B.Cu
-    @(29.3600 mm, 24.0500 mm): Track [TRIG_1V8] on B.Cu, length 7.5200 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0300 mm)
-    Local override; error
-    @(26.7000 mm, 34.4500 mm): Via [SCL_1V8] on F.Cu - B.Cu
-    @(24.1000 mm, 34.1200 mm): Track [XS_IN_3V3] on In2.Cu, length 4.0200 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0200 mm)
-    Local override; error
-    @(29.0400 mm, 19.3000 mm): Via [SCL_1V8] on F.Cu - B.Cu
-    @(29.3600 mm, 24.0500 mm): Track [TRIG_1V8] on B.Cu, length 7.5200 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0650 mm)
-    Local override; error
-    @(29.0400 mm, 19.3000 mm): Via [SCL_1V8] on F.Cu - B.Cu
-    @(28.6000 mm, 35.0000 mm): Track [+3V3] on In2.Cu, length 31.8000 mm
+    @(22.2800 mm, 19.9000 mm): Track [SCL_1V8] on In2.Cu, length 0.2000 mm
+    @(22.6200 mm, 19.9000 mm): Via [SDA_1V8] on F.Cu - B.Cu
 [clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0500 mm)
     Local override; error
-    @(22.2000 mm, 20.3200 mm): Via [SCL_1V8] on F.Cu - B.Cu
-    @(21.8500 mm, 20.0000 mm): Track [DVDD] on In2.Cu, length 2.1000 mm
-[tracks_crossing]: Tracks crossing
+    @(22.9000 mm, 21.6000 mm): Track [SCL_1V8] on B.Cu, length 0.9000 mm
+    @(22.6000 mm, 21.9000 mm): Via [DVDD] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0592 mm)
     Local override; error
-    @(20.4200 mm, 21.1000 mm): Track [SCL_1V8] on F.Cu, length 1.5698 mm
-    @(20.2390 mm, 20.5770 mm): Track [MCP] on F.Cu, length 0.7300 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0290 mm)
+    @(22.3400 mm, 20.2600 mm): Via [SCL_1V8] on F.Cu - B.Cu
+    @(22.6000 mm, 20.0500 mm): Track [SDA_1V8] on F.Cu, length 0.5652 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0561 mm)
     Local override; error
+    @(22.3400 mm, 20.2600 mm): Via [SCL_1V8] on F.Cu - B.Cu
+    @(22.6200 mm, 19.9000 mm): Via [SDA_1V8] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0561 mm)
+    Local override; error
+    @(22.3400 mm, 20.2600 mm): Via [SCL_1V8] on F.Cu - B.Cu
+    @(22.6200 mm, 19.9000 mm): Via [SDA_1V8] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0561 mm)
+    Local override; error
+    @(22.3400 mm, 20.2600 mm): Via [SCL_1V8] on F.Cu - B.Cu
+    @(22.6200 mm, 19.9000 mm): Via [SDA_1V8] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0923 mm)
+    Local override; error
+    @(20.5500 mm, 19.9000 mm): Track [SCL_1V8] on F.Cu, length 0.4904 mm
+    @(20.2390 mm, 19.9770 mm): Track [DVDD] on F.Cu, length 0.1607 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0356 mm)
+    Local override; error
+    @(19.8390 mm, 20.8770 mm): Pad H5 [MD1P] of U1 on F.Cu
+    @(19.7600 mm, 20.6200 mm): Track [SCL_1V8] on F.Cu, length 0.3130 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0921 mm)
+    Local override; error
+    @(20.2400 mm, 20.2800 mm): Track [SCL_1V8] on F.Cu, length 0.4162 mm
     @(20.2390 mm, 20.5770 mm): Pad G4 [MCP] of U1 on F.Cu
-    @(20.2400 mm, 20.2800 mm): Track [SCL_1V8] on F.Cu, length 0.3000 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0300 mm)
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0229 mm)
     Local override; error
-    @(19.5800 mm, 22.5200 mm): Via [SCL_1V8] on F.Cu - B.Cu
-    @(19.2500 mm, 19.9770 mm): Track [AVDD] on In2.Cu, length 3.4230 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0069 mm)
-    Local override; error
-    @(20.4200 mm, 20.5200 mm): Track [SCL_1V8] on F.Cu, length 0.5800 mm
-    @(20.2390 mm, 20.5770 mm): Track [MCP] on F.Cu, length 0.7300 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0180 mm)
-    Local override; error
-    @(20.6390 mm, 19.6770 mm): Track [SCL_1V8] on F.Cu, length 0.7231 mm
-    @(20.2390 mm, 19.9770 mm): Pad E4 [DVDD] of U1 on F.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0650 mm)
-    Local override; error
-    @(22.3200 mm, 21.6800 mm): Track [MD1P] on B.Cu, length 4.7200 mm
-    @(21.9800 mm, 22.1000 mm): Via [DVDD] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0811 mm)
-    Local override; error
-    @(21.3000 mm, 21.6800 mm): Track [MD1P] on B.Cu, length 1.0200 mm
-    @(22.6000 mm, 21.9000 mm): Via [DVDD] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0797 mm)
-    Local override; error
-    @(20.9500 mm, 22.2200 mm): Via [MD1P] on F.Cu - B.Cu
-    @(20.7200 mm, 21.7000 mm): Track [MCP] on B.Cu, length 0.2500 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0384 mm)
-    Local override; error
-    @(19.8390 mm, 20.2770 mm): Track [MD1N] on F.Cu, length 2.7888 mm
-    @(19.2800 mm, 20.5800 mm): Track [GND] on F.Cu, length 0.4700 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0250 mm)
-    Local override; error
-    @(22.8500 mm, 21.0000 mm): Via [MD0P] on F.Cu - B.Cu
-    @(23.1500 mm, 20.6000 mm): Track [SCL_1V8] on B.Cu, length 1.0000 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0950 mm)
-    Local override; error
-    @(21.7000 mm, 32.6500 mm): Via [MD0P] on F.Cu - B.Cu
-    @(24.0500 mm, 32.2800 mm): Track [MD0N] on In2.Cu, length 9.3500 mm
-[shorting_items]: Items shorting two nets (nets DVDD and MD0P)
-    Local override; error
-    @(21.4390 mm, 20.2770 mm): Pad F1 [DVDD] of U1 on F.Cu
-    @(21.1500 mm, 20.2800 mm): Track [MD0P] on F.Cu, length 1.2540 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0350 mm)
-    Local override; error
-    @(23.2600 mm, 22.2600 mm): Via [MD0P] on F.Cu - B.Cu
-    @(22.9500 mm, 21.6000 mm): Track [SCL_1V8] on B.Cu, length 1.0000 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0500 mm)
-    Local override; error
-    @(15.8500 mm, 32.8500 mm): Via [MD0P] on F.Cu - B.Cu
-    @(16.6000 mm, 33.2000 mm): Track [XS_IN_3V3] on In2.Cu, length 6.9000 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0700 mm)
-    Local override; error
-    @(23.2600 mm, 22.2600 mm): Via [MD0P] on F.Cu - B.Cu
-    @(21.4000 mm, 22.6800 mm): Track [DOVDD] on In2.Cu, length 5.7000 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0491 mm)
-    Local override; error
-    @(22.2000 mm, 21.6000 mm): Track [MD0N] on F.Cu, length 0.8559 mm
-    @(22.8400 mm, 22.1000 mm): Track [DVDD] on F.Cu, length 0.4000 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0775 mm)
-    Local override; error
-    @(21.6000 mm, 20.6600 mm): Track [MD0N] on F.Cu, length 1.1152 mm
-    @(21.4390 mm, 20.8770 mm): Track [DOVDD] on F.Cu, length 0.6388 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0632 mm)
-    Local override; error
-    @(21.0390 mm, 20.5770 mm): Track [MD0N] on F.Cu, length 0.5671 mm
-    @(21.4390 mm, 20.8770 mm): Track [DOVDD] on F.Cu, length 0.6388 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0550 mm)
-    Local override; error
-    @(20.7200 mm, 23.5000 mm): Track [MCP] on B.Cu, length 11.0500 mm
-    @(21.0500 mm, 26.4000 mm): Via [MD1P] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0760 mm)
-    Local override; error
-    @(20.7200 mm, 21.9500 mm): Track [MCP] on B.Cu, length 0.3330 mm
-    @(20.9500 mm, 22.2200 mm): Via [MD1P] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0730 mm)
-    Local override; error
-    @(20.5000 mm, 22.2000 mm): Track [MCP] on B.Cu, length 0.5500 mm
-    @(20.3800 mm, 22.6200 mm): Via [MCN] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0868 mm)
-    Local override; error
-    @(20.2390 mm, 20.5770 mm): Track [MCP] on F.Cu, length 0.7300 mm
-    @(20.6390 mm, 20.8770 mm): Track [MCN] on F.Cu, length 0.4877 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0500 mm)
-    Local override; error
-    @(20.4600 mm, 21.5000 mm): Track [MCP] on F.Cu, length 0.5600 mm
-    @(20.6390 mm, 20.8770 mm): Track [MCN] on F.Cu, length 0.4877 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0286 mm)
-    Local override; error
-    @(20.6390 mm, 20.8770 mm): Track [MCN] on F.Cu, length 0.4877 mm
-    @(20.3400 mm, 21.3000 mm): Track [MCP] on F.Cu, length 0.2332 mm
-[shorting_items]: Items shorting two nets (nets MCN and MCP)
-    Local override; error
-    @(20.3800 mm, 21.3800 mm): Track [MCN] on F.Cu, length 1.2400 mm
-    @(20.2390 mm, 20.5770 mm): Track [MCP] on F.Cu, length 0.7300 mm
-[shorting_items]: Items shorting two nets (nets MCN and MCP)
-    Local override; error
-    @(20.5200 mm, 21.3800 mm): Track [MCN] on F.Cu, length 0.1400 mm
-    @(20.2390 mm, 20.5770 mm): Track [MCP] on F.Cu, length 0.7300 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0868 mm)
-    Local override; error
-    @(20.5200 mm, 21.3500 mm): Track [MCN] on F.Cu, length 0.0300 mm
-    @(20.2390 mm, 20.5770 mm): Track [MCP] on F.Cu, length 0.7300 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0574 mm)
-    Local override; error
-    @(20.6390 mm, 19.6770 mm): Pad D3 [SCL_1V8] of U1 on F.Cu
-    @(20.9800 mm, 19.8500 mm): Via [GND] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0825 mm)
-    Local override; error
-    @(19.8390 mm, 19.0770 mm): Track [GND] on F.Cu, length 0.5000 mm
-    @(19.4200 mm, 18.4200 mm): Via [AVDD] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0980 mm)
-    Local override; error
-    @(19.1500 mm, 21.0500 mm): Track [GND] on F.Cu, length 0.3023 mm
-    @(19.0390 mm, 20.8770 mm): Track [VREFN] on F.Cu, length 1.0355 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0910 mm)
-    Local override; error
-    @(19.2800 mm, 20.5800 mm): Track [GND] on F.Cu, length 0.4700 mm
-    @(19.0390 mm, 20.8770 mm): Pad H7 [VREFN] of U1 on F.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0404 mm)
-    Local override; error
-    @(18.9800 mm, 21.3000 mm): Track [GND] on F.Cu, length 0.1300 mm
-    @(19.0390 mm, 20.8770 mm): Track [VREFN] on F.Cu, length 1.0355 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0980 mm)
-    Local override; error
-    @(19.2800 mm, 21.0500 mm): Track [GND] on F.Cu, length 0.1300 mm
-    @(19.0390 mm, 20.8770 mm): Track [VREFN] on F.Cu, length 1.0355 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0348 mm)
-    Local override; error
-    @(22.8000 mm, 19.6600 mm): Track [EXTCLK] on F.Cu, length 0.1720 mm
-    @(22.5600 mm, 19.9000 mm): Via [SDA_1V8] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0276 mm)
-    Local override; error
-    @(22.6600 mm, 19.5600 mm): Track [EXTCLK] on F.Cu, length 1.2266 mm
-    @(21.4390 mm, 20.2770 mm): Track [DVDD] on F.Cu, length 0.5547 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0300 mm)
-    Local override; error
-    @(20.3500 mm, 21.2800 mm): Track [DVDD] on B.Cu, length 2.2500 mm
-    @(20.8500 mm, 21.6600 mm): Via [MCP] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0254 mm)
-    Local override; error
-    @(22.6000 mm, 21.2800 mm): Track [DVDD] on B.Cu, length 0.6200 mm
-    @(22.8500 mm, 21.0000 mm): Via [MD0P] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0697 mm)
-    Local override; error
-    @(22.6000 mm, 21.9000 mm): Via [DVDD] on F.Cu - B.Cu
-    @(22.2000 mm, 21.6000 mm): Track [MD0N] on F.Cu, length 0.8559 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0274 mm)
-    Local override; error
-    @(21.4390 mm, 19.6770 mm): Pad D1 [EXTCLK] of U1 on F.Cu
-    @(21.5800 mm, 20.0000 mm): Via [DVDD] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0026 mm)
-    Local override; error
-    @(21.4390 mm, 19.6770 mm): Pad D1 [EXTCLK] of U1 on F.Cu
-    @(21.3000 mm, 19.7400 mm): Track [DVDD] on F.Cu, length 0.2617 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0180 mm)
-    Local override; error
-    @(21.4390 mm, 20.2770 mm): Track [DVDD] on F.Cu, length 0.5547 mm
-    @(21.1500 mm, 20.2800 mm): Track [MD0P] on F.Cu, length 1.2540 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0042 mm)
-    Local override; error
-    @(21.0390 mm, 19.3770 mm): Pad C2 [SDA_1V8] of U1 on F.Cu
-    @(21.1200 mm, 19.5500 mm): Track [DVDD] on F.Cu, length 0.8978 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0180 mm)
-    Local override; error
-    @(21.4390 mm, 20.2770 mm): Track [DVDD] on F.Cu, length 0.3108 mm
-    @(21.1500 mm, 20.2800 mm): Track [MD0P] on F.Cu, length 1.2540 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0491 mm)
-    Local override; error
-    @(22.8400 mm, 21.7000 mm): Track [DVDD] on F.Cu, length 1.2400 mm
-    @(22.2000 mm, 21.6000 mm): Track [MD0N] on F.Cu, length 0.8559 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0300 mm)
-    Local override; error
-    @(19.8000 mm, 9.0000 mm): Track [DOVDD] on In2.Cu, length 10.0200 mm
-    @(19.4200 mm, 18.4200 mm): Via [AVDD] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0794 mm)
-    Local override; error
-    @(19.8000 mm, 19.0200 mm): Track [DOVDD] on In2.Cu, length 0.5800 mm
-    @(19.6000 mm, 19.4000 mm): Via [GND] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0100 mm)
-    Local override; error
-    @(29.0500 mm, 22.6800 mm): Via [DOVDD] on F.Cu - B.Cu
-    @(29.3600 mm, 24.0500 mm): Track [TRIG_1V8] on B.Cu, length 7.5200 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0750 mm)
-    Local override; error
-    @(29.0500 mm, 22.6800 mm): Via [DOVDD] on F.Cu - B.Cu
-    @(28.6000 mm, 35.0000 mm): Track [+3V3] on In2.Cu, length 31.8000 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0395 mm)
+    @(19.6200 mm, 20.9000 mm): Track [SCL_1V8] on F.Cu, length 0.5337 mm
+    @(19.4800 mm, 20.9600 mm): Track [MD1N] on F.Cu, length 2.1524 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0895 mm)
     Local override; error
     @(21.5800 mm, 21.5000 mm): Track [DOVDD] on F.Cu, length 1.1502 mm
     @(21.9800 mm, 22.1000 mm): Via [DVDD] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0500 mm)
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0947 mm)
     Local override; error
-    @(19.2500 mm, 19.9770 mm): Track [AVDD] on In2.Cu, length 1.5570 mm
-    @(19.6000 mm, 19.4000 mm): Via [GND] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0325 mm)
+    @(17.5000 mm, 20.0400 mm): Via [VREF1] on F.Cu - B.Cu
+    @(19.0390 mm, 19.6770 mm): Track [VREFGS] on F.Cu, length 1.9391 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0850 mm)
     Local override; error
-    @(19.4390 mm, 18.7770 mm): Pad A6 [GND] of U1 on F.Cu
-    @(19.4200 mm, 18.4200 mm): Via [AVDD] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0950 mm)
+    @(23.6600 mm, 32.9000 mm): Track [IO1_CLK] on B.Cu, length 18.3500 mm
+    @(24.0200 mm, 17.1000 mm): Via [EXTCLK] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0658 mm)
     Local override; error
-    @(28.6000 mm, 33.7000 mm): Track [+3V3] on In2.Cu, length 19.6000 mm
-    @(28.1200 mm, 34.1200 mm): Via [XS_IN_3V3] on F.Cu - B.Cu
+    @(20.7200 mm, 21.9500 mm): Track [MCP] on B.Cu, length 0.3138 mm
+    @(20.9500 mm, 22.2200 mm): Via [MD1P] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0738 mm)
+    Local override; error
+    @(20.6390 mm, 20.8770 mm): Pad H3 [MCN] of U1 on F.Cu
+    @(20.8200 mm, 20.7200 mm): Track [MCP] on F.Cu, length 0.7023 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0796 mm)
+    Local override; error
+    @(20.6000 mm, 20.5800 mm): Track [MCP] on F.Cu, length 0.2608 mm
+    @(20.6390 mm, 20.8770 mm): Pad H3 [MCN] of U1 on F.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0489 mm)
+    Local override; error
+    @(20.5000 mm, 22.6200 mm): Via [MCN] on F.Cu - B.Cu
+    @(20.6000 mm, 22.2400 mm): Track [MCP] on B.Cu, length 0.4383 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0800 mm)
+    Local override; error
+    @(19.9700 mm, 21.1200 mm): Track [MD1P] on In2.Cu, length 1.1000 mm
+    @(19.6400 mm, 21.8500 mm): Via [SCL_1V8] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0900 mm)
+    Local override; error
+    @(22.3200 mm, 21.6800 mm): Track [MD1P] on B.Cu, length 4.7200 mm
+    @(21.9800 mm, 22.1000 mm): Via [DVDD] on F.Cu - B.Cu
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0800 mm)
+    Local override; error
+    @(21.0500 mm, 26.4000 mm): Via [MD1P] on F.Cu - B.Cu
+    @(20.7200 mm, 23.5000 mm): Track [MCP] on B.Cu, length 11.0500 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0489 mm)
+    Local override; error
+    @(20.9500 mm, 22.2200 mm): Via [MD1P] on F.Cu - B.Cu
+    @(20.6000 mm, 22.2400 mm): Track [MCP] on B.Cu, length 0.4383 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0856 mm)
+    Local override; error
+    @(19.8390 mm, 20.8770 mm): Track [MD1P] on F.Cu, length 0.1825 mm
+    @(19.7600 mm, 20.6200 mm): Track [SCL_1V8] on F.Cu, length 0.3130 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0897 mm)
+    Local override; error
+    @(19.5800 mm, 20.6800 mm): Track [MD1N] on F.Cu, length 0.2973 mm
+    @(19.9000 mm, 20.5200 mm): Track [SCL_1V8] on F.Cu, length 0.1720 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0190 mm)
+    Local override; error
+    @(19.8390 mm, 20.2770 mm): Track [MD1N] on F.Cu, length 0.4791 mm
+    @(19.9000 mm, 20.5200 mm): Track [SCL_1V8] on F.Cu, length 0.1720 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0523 mm)
+    Local override; error
+    @(19.4800 mm, 20.9600 mm): Track [MD1N] on F.Cu, length 2.1524 mm
+    @(19.7600 mm, 20.6200 mm): Track [SCL_1V8] on F.Cu, length 0.3130 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0219 mm)
+    Local override; error
+    @(21.0390 mm, 20.5770 mm): Pad G2 [MD0N] of U1 on F.Cu
+    @(20.6390 mm, 20.2770 mm): Track [MD0P] on F.Cu, length 0.7317 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0615 mm)
+    Local override; error
+    @(21.3500 mm, 20.4500 mm): Track [MD0P] on F.Cu, length 0.5523 mm
+    @(21.6000 mm, 20.6600 mm): Track [MD0N] on F.Cu, length 1.0734 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0882 mm)
+    Local override; error
+    @(21.0390 mm, 20.5770 mm): Track [MD0N] on F.Cu, length 0.5671 mm
+    @(21.4390 mm, 20.8770 mm): Track [DOVDD] on F.Cu, length 0.6388 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0800 mm)
+    Local override; error
+    @(20.9200 mm, 19.9800 mm): Via [GND] on F.Cu - B.Cu
+    @(20.6390 mm, 20.2770 mm): Track [MD0P] on F.Cu, length 0.7317 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0523 mm)
+    Local override; error
+    @(19.2800 mm, 20.5800 mm): Track [GND] on F.Cu, length 0.2263 mm
+    @(19.8390 mm, 20.2770 mm): Track [MD1N] on F.Cu, length 0.4791 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0523 mm)
+    Local override; error
+    @(19.4400 mm, 20.7400 mm): Track [GND] on F.Cu, length 0.2953 mm
+    @(19.8390 mm, 20.2770 mm): Track [MD1N] on F.Cu, length 0.4791 mm
+[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0743 mm)
+    Local override; error
+    @(19.4390 mm, 20.5770 mm): Track [GND] on F.Cu, length 0.4590 mm
+    @(19.8390 mm, 20.2770 mm): Track [MD1N] on F.Cu, length 0.4791 mm
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(27.6000 mm, 21.3000 mm): Footprint R2
-    @(29.7000 mm, 22.5000 mm): Footprint R3
+    @(16.6000 mm, 19.2500 mm): Footprint C10
+    @(16.6000 mm, 19.8500 mm): Footprint C11
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(14.6000 mm, 20.5000 mm): Footprint C14
-    @(14.6000 mm, 21.1500 mm): Footprint C15
+    @(20.0000 mm, 38.2000 mm): Footprint J1
+    @(27.5000 mm, 33.2500 mm): Footprint Q2
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
     @(14.6000 mm, 20.5000 mm): Footprint C14
     @(14.6000 mm, 19.8500 mm): Footprint C12
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(16.6000 mm, 19.8500 mm): Footprint C11
-    @(16.6000 mm, 19.2500 mm): Footprint C10
+    @(14.6000 mm, 20.5000 mm): Footprint C14
+    @(14.6000 mm, 21.1500 mm): Footprint C15
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(16.6000 mm, 19.8500 mm): Footprint C11
     @(16.6000 mm, 20.4200 mm): Footprint C13
+    @(16.6000 mm, 19.8500 mm): Footprint C11
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(20.0000 mm, 38.2000 mm): Footprint J1
-    @(27.5000 mm, 33.4000 mm): Footprint Q2
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
-    @(27.5000 mm, 30.1500 mm): Footprint Q1
-    @(27.5000 mm, 33.4000 mm): Footprint Q2
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
-    @(32.5000 mm, 34.8000 mm): Footprint C41
     @(36.5000 mm, 36.5000 mm): Footprint MH4
+    @(32.5000 mm, 34.8000 mm): Footprint C41
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(26.8000 mm, 23.6000 mm): Footprint C24
-    @(29.7000 mm, 22.5000 mm): Footprint R3
+    @(27.5000 mm, 33.2500 mm): Footprint Q2
+    @(27.5000 mm, 30.1500 mm): Footprint Q1
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(29.7000 mm, 22.5000 mm): Footprint R3
     @(31.0000 mm, 20.0000 mm): Footprint HH2
+    @(29.8000 mm, 22.5000 mm): Footprint R3
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(29.8000 mm, 22.5000 mm): Footprint R3
+    @(27.6000 mm, 21.3000 mm): Footprint R2
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
-    @(21.1200 mm, 19.5500 mm): Track [DVDD] on F.Cu, length 0.8978 mm
-    @(21.0390 mm, 19.3770 mm): Pad C2 [SDA_1V8] of U1 on F.Cu
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(21.1500 mm, 20.2800 mm): Track [MD0P] on F.Cu, length 1.2540 mm
+    @(21.3500 mm, 20.4500 mm): Track [MD0P] on F.Cu, length 0.5523 mm
     @(21.4390 mm, 20.2770 mm): Pad F1 [DVDD] of U1 on F.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
-    @(21.4390 mm, 20.2770 mm): Track [DVDD] on F.Cu, length 0.5547 mm
-    @(21.4390 mm, 19.6770 mm): Pad D1 [EXTCLK] of U1 on F.Cu
+    @(21.1600 mm, 19.6600 mm): Track [DVDD] on F.Cu, length 0.9635 mm
+    @(20.6390 mm, 19.6770 mm): Pad D3 [SCL_1V8] of U1 on F.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
-    @(21.3000 mm, 19.7400 mm): Track [DVDD] on F.Cu, length 0.2617 mm
-    @(21.4390 mm, 19.6770 mm): Pad D1 [EXTCLK] of U1 on F.Cu
+    @(20.6390 mm, 20.2770 mm): Track [MD0P] on F.Cu, length 0.7317 mm
+    @(21.4390 mm, 20.2770 mm): Pad F1 [DVDD] of U1 on F.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
-    @(21.5800 mm, 20.0000 mm): Via [DVDD] on F.Cu - B.Cu
-    @(21.4390 mm, 19.6770 mm): Pad D1 [EXTCLK] of U1 on F.Cu
+    @(20.6390 mm, 20.2770 mm): Track [MD0P] on F.Cu, length 0.7317 mm
+    @(21.0390 mm, 20.5770 mm): Pad G2 [MD0N] of U1 on F.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
-    @(20.6390 mm, 19.6770 mm): Track [SCL_1V8] on F.Cu, length 0.7231 mm
-    @(20.2390 mm, 19.9770 mm): Pad E4 [DVDD] of U1 on F.Cu
+    @(19.8390 mm, 20.2770 mm): Track [MD1N] on F.Cu, length 0.4791 mm
+    @(19.4390 mm, 20.5770 mm): Pad G6 [GND] of U1 on F.Cu
 [solder_mask_bridge]: Front solder mask aperture bridges items with different nets
     Rule: board setup solder mask min width; error
-    @(20.2400 mm, 20.2800 mm): Track [SCL_1V8] on F.Cu, length 0.3000 mm
-    @(20.2390 mm, 20.5770 mm): Pad G4 [MCP] of U1 on F.Cu
+    @(19.5800 mm, 20.6800 mm): Track [MD1N] on F.Cu, length 0.2973 mm
+    @(19.4390 mm, 20.5770 mm): Pad G6 [GND] of U1 on F.Cu
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
     @(40.0000 mm, 40.0000 mm): Segment on Edge.Cuts
@@ -386,6 +234,34 @@
 [text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)
     Rule: board setup constraints silk text height; warning
     @(19.0390 mm, 18.0770 mm): Footprint text of U1 (A2)
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(28.2600 mm, 31.7100 mm): Segment of Q1 on F.Silkscreen
+    @(26.7400 mm, 31.6900 mm): Segment of Q2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(26.7400 mm, 31.7100 mm): Segment of Q1 on F.Silkscreen
+    @(26.7400 mm, 31.6900 mm): Segment of Q2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(28.2600 mm, 30.7100 mm): Segment of Q1 on F.Silkscreen
+    @(26.7400 mm, 31.6900 mm): Segment of Q2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(28.2600 mm, 31.7100 mm): Segment of Q1 on F.Silkscreen
+    @(26.7400 mm, 31.7400 mm): Segment of Q2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(26.7400 mm, 31.7400 mm): Segment of Q2 on F.Silkscreen
+    @(26.7400 mm, 31.7100 mm): Segment of Q1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(28.2600 mm, 31.7100 mm): Segment of Q1 on F.Silkscreen
+    @(28.2600 mm, 31.6900 mm): Segment of Q2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(28.2600 mm, 30.7100 mm): Segment of Q1 on F.Silkscreen
+    @(28.2600 mm, 31.6900 mm): Segment of Q2 on F.Silkscreen
 
 ** Found 0 unconnected pads **
 
