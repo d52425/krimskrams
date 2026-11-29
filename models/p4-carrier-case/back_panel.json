@@ -11,11 +11,11 @@
    "command": "sketch.rectangle.two_point",
    "params": {
     "p0": [
-     0.6,
+     1.2,
      2.5
     ],
     "p1": [
-     89.4,
+     88.8,
      87.5
     ]
    }

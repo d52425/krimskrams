@@ -60,6 +60,370 @@
   {
    "command": "sketch.create",
    "params": {
+    "plane": "XY",
+    "name": "Rails"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     2.0,
+     51
+    ],
+    "p1": [
+     4.5,
+     87.5
+    ]
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     85.5,
+     51
+    ],
+    "p1": [
+     88.0,
+     87.5
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 68,
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "BackBeam"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     45,
+     83.7
+    ],
+    "p1": [
+     87.5,
+     87.5
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 90,
+    "direction": "positive",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "BackBeamCut"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     4.5,
+     45
+    ],
+    "p1": [
+     85.5,
+     87.5
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 87.5,
+    "direction": "positive",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "GrooveFCut"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     45,
+     0.8
+    ],
+    "p1": [
+     87.5,
+     4.2
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 90,
+    "direction": "positive",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "GrooveFSkinL"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     45,
+     0.4
+    ],
+    "p1": [
+     87.5,
+     4.6
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 1.0,
+    "direction": "positive",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "GrooveFSkinR"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     89.0,
+     -4.6
+    ],
+    "p1": [
+     90.0,
+     -0.4
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 87.5,
+    "direction": "positive",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "GrooveFSkinTrim"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     89.0,
+     0
+    ],
+    "p1": [
+     90.0,
+     45
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 4.6,
+    "direction": "positive",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "GrooveBCut"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     45,
+     83.3
+    ],
+    "p1": [
+     87.5,
+     86.7
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 90,
+    "direction": "positive",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "GrooveBSkinL"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     45,
+     82.9
+    ],
+    "p1": [
+     87.5,
+     87.1
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 1.0,
+    "direction": "positive",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "GrooveBSkinR"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     89.0,
+     -87.1
+    ],
+    "p1": [
+     90.0,
+     -82.9
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 87.5,
+    "direction": "positive",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "GrooveBSkinTrim"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     89.0,
+     0
+    ],
+    "p1": [
+     90.0,
+     45
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 87.1,
+    "direction": "positive",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
     "plane": "YZ",
     "name": "LeftWall"
    }
@@ -110,7 +474,7 @@
   {
    "command": "solid.extrude",
    "params": {
-    "distance": 3,
+    "distance": 5.5,
     "direction": "positive",
     "operation": "cut"
    }
@@ -124,7 +488,7 @@
      20
     ],
     "diameter": 3.4,
-    "depth": 3
+    "depth": 5
    }
   },
   {
@@ -136,7 +500,7 @@
      65
     ],
     "diameter": 3.4,
-    "depth": 3
+    "depth": 5
    }
   },
   {
@@ -148,7 +512,7 @@
      20
     ],
     "diameter": 3.4,
-    "depth": 3
+    "depth": 5
    }
   },
   {
@@ -160,215 +524,7 @@
      65
     ],
     "diameter": 3.4,
-    "depth": 3
-   }
-  },
-  {
-   "command": "solid.hole",
-   "params": {
-    "position": [
-     0,
-     48,
-     20
-    ],
-    "diameter": 3.4,
-    "depth": 3
-   }
-  },
-  {
-   "command": "solid.hole",
-   "params": {
-    "position": [
-     0,
-     48,
-     65
-    ],
-    "diameter": 3.4,
-    "depth": 3
-   }
-  },
-  {
-   "command": "solid.hole",
-   "params": {
-    "position": [
-     90,
-     48,
-     20
-    ],
-    "diameter": 3.4,
-    "depth": 3
-   }
-  },
-  {
-   "command": "solid.hole",
-   "params": {
-    "position": [
-     90,
-     48,
-     65
-    ],
-    "diameter": 3.4,
-    "depth": 3
-   }
-  },
-  {
-   "command": "solid.hole",
-   "params": {
-    "position": [
-     0,
-     48,
-     20
-    ],
-    "diameter": 3.4,
-    "depth": 3
-   }
-  },
-  {
-   "command": "solid.hole",
-   "params": {
-    "position": [
-     0,
-     48,
-     65
-    ],
-    "diameter": 3.4,
-    "depth": 3
-   }
-  },
-  {
-   "command": "solid.hole",
-   "params": {
-    "position": [
-     90,
-     48,
-     20
-    ],
-    "diameter": 3.4,
-    "depth": 3
-   }
-  },
-  {
-   "command": "solid.hole",
-   "params": {
-    "position": [
-     90,
-     48,
-     65
-    ],
-    "diameter": 3.4,
-    "depth": 3
-   }
-  },
-  {
-   "command": "solid.hole",
-   "params": {
-    "position": [
-     0,
-     48,
-     20
-    ],
-    "diameter": 3.4,
-    "depth": 3
-   }
-  },
-  {
-   "command": "solid.hole",
-   "params": {
-    "position": [
-     0,
-     48,
-     65
-    ],
-    "diameter": 3.4,
-    "depth": 3
-   }
-  },
-  {
-   "command": "solid.hole",
-   "params": {
-    "position": [
-     90,
-     48,
-     20
-    ],
-    "diameter": 3.4,
-    "depth": 3
-   }
-  },
-  {
-   "command": "solid.hole",
-   "params": {
-    "position": [
-     90,
-     48,
-     65
-    ],
-    "diameter": 3.4,
-    "depth": 3
-   }
-  },
-  {
-   "command": "sketch.create",
-   "params": {
-    "plane": "YZ",
-    "name": "SlitFront"
-   }
-  },
-  {
-   "command": "sketch.rectangle.two_point",
-   "params": {
-    "p0": [
-     45,
-     0.8
-    ],
-    "p1": [
-     87.5,
-     4.2
-    ]
-   }
-  },
-  {
-   "command": "sketch.finish",
-   "params": {}
-  },
-  {
-   "command": "solid.extrude",
-   "params": {
-    "distance": 90,
-    "direction": "positive",
-    "operation": "cut"
-   }
-  },
-  {
-   "command": "sketch.create",
-   "params": {
-    "plane": "YZ",
-    "name": "SlitBack"
-   }
-  },
-  {
-   "command": "sketch.rectangle.two_point",
-   "params": {
-    "p0": [
-     45,
-     82.8
-    ],
-    "p1": [
-     87.5,
-     86.2
-    ]
-   }
-  },
-  {
-   "command": "sketch.finish",
-   "params": {}
-  },
-  {
-   "command": "solid.extrude",
-   "params": {
-    "distance": 90,
-    "direction": "positive",
-    "operation": "cut"
+    "depth": 5
    }
   }
  ]
