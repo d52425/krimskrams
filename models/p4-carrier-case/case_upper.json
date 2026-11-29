@@ -4,7 +4,20 @@
    "command": "sketch.create",
    "params": {
     "plane": "XY",
-    "name": "Box"
+    "name": "Walls"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     0,
+     87.5
+    ],
+    "p1": [
+     90,
+     90
+    ]
    }
   },
   {
@@ -15,8 +28,21 @@
      45
     ],
     "p1": [
+     2.5,
+     88.0
+    ]
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     87.5,
+     45
+    ],
+    "p1": [
      90,
-     90
+     88.0
     ]
    }
   },
@@ -29,135 +55,6 @@
    "params": {
     "distance": 87.5,
     "body_name": "CaseUpper"
-   }
-  },
-  {
-   "command": "solid.shell",
-   "params": {
-    "faces": [
-     [
-      45,
-      45,
-      45
-     ],
-     [
-      45,
-      67.5,
-      87.5
-     ]
-    ],
-    "thickness": 2.5
-   }
-  },
-  {
-   "command": "sketch.create",
-   "params": {
-    "plane": "XY",
-    "name": "Posts"
-   }
-  },
-  {
-   "command": "sketch.circle.center",
-   "params": {
-    "center": [
-     6,
-     84
-    ],
-    "diameter": 7
-   }
-  },
-  {
-   "command": "sketch.circle.center",
-   "params": {
-    "center": [
-     84,
-     84
-    ],
-    "diameter": 7
-   }
-  },
-  {
-   "command": "sketch.finish",
-   "params": {}
-  },
-  {
-   "command": "solid.extrude",
-   "params": {
-    "distance": 87.5,
-    "operation": "join"
-   }
-  },
-  {
-   "command": "solid.hole",
-   "params": {
-    "position": [
-     6,
-     84,
-     87.5
-    ],
-    "diameter": 2.5,
-    "depth": 12
-   }
-  },
-  {
-   "command": "solid.hole",
-   "params": {
-    "position": [
-     84,
-     84,
-     87.5
-    ],
-    "diameter": 2.5,
-    "depth": 12
-   }
-  },
-  {
-   "command": "sketch.create",
-   "params": {
-    "plane": "XY",
-    "name": "FrontHoles"
-   }
-  },
-  {
-   "command": "sketch.circle.center",
-   "params": {
-    "center": [
-     45,
-     45
-    ],
-    "diameter": 58
-   }
-  },
-  {
-   "command": "sketch.circle.center",
-   "params": {
-    "center": [
-     13,
-     77
-    ],
-    "diameter": 3.4
-   }
-  },
-  {
-   "command": "sketch.circle.center",
-   "params": {
-    "center": [
-     77,
-     77
-    ],
-    "diameter": 3.4
-   }
-  },
-  {
-   "command": "sketch.finish",
-   "params": {}
-  },
-  {
-   "command": "solid.extrude",
-   "params": {
-    "distance": 3,
-    "direction": "positive",
-    "operation": "cut"
    }
   },
   {
@@ -264,6 +161,214 @@
     ],
     "diameter": 3.4,
     "depth": 3
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0,
+     48,
+     20
+    ],
+    "diameter": 3.4,
+    "depth": 3
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0,
+     48,
+     65
+    ],
+    "diameter": 3.4,
+    "depth": 3
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     90,
+     48,
+     20
+    ],
+    "diameter": 3.4,
+    "depth": 3
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     90,
+     48,
+     65
+    ],
+    "diameter": 3.4,
+    "depth": 3
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0,
+     48,
+     20
+    ],
+    "diameter": 3.4,
+    "depth": 3
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0,
+     48,
+     65
+    ],
+    "diameter": 3.4,
+    "depth": 3
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     90,
+     48,
+     20
+    ],
+    "diameter": 3.4,
+    "depth": 3
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     90,
+     48,
+     65
+    ],
+    "diameter": 3.4,
+    "depth": 3
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0,
+     48,
+     20
+    ],
+    "diameter": 3.4,
+    "depth": 3
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0,
+     48,
+     65
+    ],
+    "diameter": 3.4,
+    "depth": 3
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     90,
+     48,
+     20
+    ],
+    "diameter": 3.4,
+    "depth": 3
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     90,
+     48,
+     65
+    ],
+    "diameter": 3.4,
+    "depth": 3
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "SlitFront"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     45,
+     0.8
+    ],
+    "p1": [
+     87.5,
+     4.2
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 90,
+    "direction": "positive",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "SlitBack"
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     45,
+     82.8
+    ],
+    "p1": [
+     87.5,
+     86.2
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 90,
+    "direction": "positive",
+    "operation": "cut"
    }
   }
  ]

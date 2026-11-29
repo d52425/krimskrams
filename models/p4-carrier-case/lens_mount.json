@@ -11,12 +11,12 @@
    "command": "sketch.rectangle.two_point",
    "params": {
     "p0": [
-     7,
-     7
+     0.6,
+     2.5
     ],
     "p1": [
-     83,
-     83
+     89.4,
+     87.5
     ]
    }
   },
@@ -230,64 +230,6 @@
    "command": "solid.extrude",
    "params": {
     "distance": 7.5,
-    "operation": "cut"
-   }
-  },
-  {
-   "command": "sketch.create",
-   "params": {
-    "plane": "XY",
-    "name": "AttachHoles"
-   }
-  },
-  {
-   "command": "sketch.circle.center",
-   "params": {
-    "center": [
-     13,
-     13
-    ],
-    "diameter": 2.5
-   }
-  },
-  {
-   "command": "sketch.circle.center",
-   "params": {
-    "center": [
-     77,
-     13
-    ],
-    "diameter": 2.5
-   }
-  },
-  {
-   "command": "sketch.circle.center",
-   "params": {
-    "center": [
-     13,
-     77
-    ],
-    "diameter": 2.5
-   }
-  },
-  {
-   "command": "sketch.circle.center",
-   "params": {
-    "center": [
-     77,
-     77
-    ],
-    "diameter": 2.5
-   }
-  },
-  {
-   "command": "sketch.finish",
-   "params": {}
-  },
-  {
-   "command": "solid.extrude",
-   "params": {
-    "distance": 3.5,
     "operation": "cut"
    }
   }

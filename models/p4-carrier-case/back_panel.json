@@ -11,12 +11,12 @@
    "command": "sketch.rectangle.two_point",
    "params": {
     "p0": [
-     0,
-     0
+     0.6,
+     2.5
     ],
     "p1": [
-     90,
-     90
+     89.4,
+     87.5
     ]
    }
   },
@@ -27,15 +27,15 @@
   {
    "command": "solid.extrude",
    "params": {
-    "distance": 2.5,
-    "body_name": "Lid"
+    "distance": 3,
+    "body_name": "BackPanel"
    }
   },
   {
    "command": "sketch.create",
    "params": {
     "plane": "XY",
-    "name": "BoardPosts"
+    "name": "Standoffs"
    }
   },
   {
@@ -85,7 +85,7 @@
   {
    "command": "solid.extrude",
    "params": {
-    "distance": 14.5,
+    "distance": 15,
     "operation": "join"
    }
   },
@@ -93,7 +93,7 @@
    "command": "sketch.create",
    "params": {
     "plane": "XY",
-    "name": "ScrewHoles"
+    "name": "Pilots"
    }
   },
   {
@@ -101,9 +101,9 @@
    "params": {
     "center": [
      6,
-     6
+     17.5
     ],
-    "diameter": 3.4
+    "diameter": 2.5
    }
   },
   {
@@ -111,9 +111,9 @@
    "params": {
     "center": [
      84,
-     6
+     17.5
     ],
-    "diameter": 3.4
+    "diameter": 2.5
    }
   },
   {
@@ -121,9 +121,9 @@
    "params": {
     "center": [
      6,
-     84
+     72.5
     ],
-    "diameter": 3.4
+    "diameter": 2.5
    }
   },
   {
@@ -131,9 +131,9 @@
    "params": {
     "center": [
      84,
-     84
+     72.5
     ],
-    "diameter": 3.4
+    "diameter": 2.5
    }
   },
   {
@@ -143,56 +143,8 @@
   {
    "command": "solid.extrude",
    "params": {
-    "distance": 3,
+    "distance": 13,
     "operation": "cut"
-   }
-  },
-  {
-   "command": "solid.hole",
-   "params": {
-    "position": [
-     6,
-     17.5,
-     14.5
-    ],
-    "diameter": 2.5,
-    "depth": 10
-   }
-  },
-  {
-   "command": "solid.hole",
-   "params": {
-    "position": [
-     84,
-     17.5,
-     14.5
-    ],
-    "diameter": 2.5,
-    "depth": 10
-   }
-  },
-  {
-   "command": "solid.hole",
-   "params": {
-    "position": [
-     6,
-     72.5,
-     14.5
-    ],
-    "diameter": 2.5,
-    "depth": 10
-   }
-  },
-  {
-   "command": "solid.hole",
-   "params": {
-    "position": [
-     84,
-     72.5,
-     14.5
-    ],
-    "diameter": 2.5,
-    "depth": 10
    }
   }
  ]
