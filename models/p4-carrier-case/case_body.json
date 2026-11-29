@@ -220,11 +220,24 @@
    "command": "sketch.rectangle.two_point",
    "params": {
     "p0": [
-     16,
+     17,
      60
     ],
     "p1": [
-     30,
+     22,
+     77
+    ]
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     24,
+     60
+    ],
+    "p1": [
+     29,
      77
     ]
    }
@@ -286,6 +299,106 @@
     ],
     "diameter": 2.5,
     "depth": 12
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "BottomBoss"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     45,
+     -43.75
+    ],
+    "diameter": 14
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 10,
+    "direction": "positive",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "BottomCuts"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     45,
+     -43.75
+    ],
+    "diameter": 6.4
+   }
+  },
+  {
+   "command": "sketch.rectangle.two_point",
+   "params": {
+    "p0": [
+     17,
+     -72
+    ],
+    "p1": [
+     33,
+     -57
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 3,
+    "direction": "positive",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "TripodHole"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     45,
+     -43.75
+    ],
+    "diameter": 6.4
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 8,
+    "direction": "positive",
+    "operation": "cut"
    }
   }
  ]
