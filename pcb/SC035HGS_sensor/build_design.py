@@ -371,7 +371,7 @@ import pcbnew
 MM = pcbnew.FromMM
 
 board = pcbnew.BOARD()
-board.SetCopperLayerCount(4)
+board.SetCopperLayerCount(6)
 nets = {}
 for name in ALL_NETS:
     ni = pcbnew.NETINFO_ITEM(board, name)
@@ -427,7 +427,7 @@ def route(net, pts, layer=pcbnew.F_Cu, w=0.1):
             track(a, b, w, net, layer)
 
 
-def via(pos, net, w=0.4, drill=0.2):
+def via(pos, net, w=0.35, drill=0.2):
     v = pcbnew.PCB_VIA(board)
     v.SetPosition(pcbnew.VECTOR2I(MM(pos[0]), MM(pos[1])))
     v.SetViaType(pcbnew.VIATYPE_THROUGH)
@@ -504,13 +504,13 @@ print("U1 B1", pad_pos(FPS["U1"], "B1"), "H1", pad_pos(FPS["U1"], "H1"))
 
 SP = {b: pad_pos(FPS["U1"], b) for b in NETMAP["U1"]}
 JP = {str(k): pad_pos(j1, str(k)) for k in range(1, 23)}
-F, B, IN1, IN2 = pcbnew.F_Cu, pcbnew.B_Cu, pcbnew.In1_Cu, pcbnew.In2_Cu
+F, B, IN1, IN2, IN3, IN4 = pcbnew.F_Cu, pcbnew.B_Cu, pcbnew.In1_Cu, pcbnew.In2_Cu, pcbnew.In3_Cu, pcbnew.In4_Cu
 
 # ---- MIPI (v4 routing) ----
 # MCP: F south first at x=20.24 (row G is fully populated), jog west, south at x=20.15
-route("MCP", [SP["G4"], (20.6, 20.58), (20.82, 20.72), (21.06, 21.38), (20.88, 21.7)])
+route("MCP", [SP["G4"], (20.6, 20.58), (20.749, 20.607), (21.049, 21.007), (21.06, 21.38), (20.88, 21.7)], F, 0.09)
 via((20.88, 21.7), "MCP")
-route("MCP", [(20.88, 21.7), (20.72, 21.74), (20.72, 21.95), (20.6, 22.24), (20.85, 22.6), (20.83, 23.5), (20.72, 23.5), (20.72, 34.55), (JP["9"][0], 34.55)], B)
+route("MCP", [(20.88, 21.7), (20.35, 21.78), (19.98, 22.25), (19.98, 24.55), (20.72, 24.75), (20.72, 34.55), (JP["9"][0], 34.55)], B)
 via((JP["9"][0], 34.55), "MCP")
 route("MCP", [(JP["9"][0], 34.55), JP["9"]])
 # MCN: F diagonal -> B (south at x=20.85, west at y=22.15, south at x=15.4) -> F stub
@@ -531,7 +531,7 @@ via((JP["8"][0], 34.9), "MCN")
 route("MCN", [(JP["8"][0], 34.9), JP["8"]])
 # MD0N: F south channel between H1/H3 -> via -> B south at x=21.2 -> In2 hop
 # over XS_IN -> B -> In2 west at y=34.4 -> F stub
-route("MD0N", [SP["G2"], (21.6, 20.66), (22.2, 21.55), (23.15, 21.38), (24.05, 20.8)])
+route("MD0N", [SP["G2"], (21.7, 20.63), (22.2, 21.55), (23.15, 21.38), (24.05, 20.8)])
 via((24.05, 20.8), "MD0N")
 route("MD0N", [(24.05, 20.8), (24.05, 32.28)], B)
 via((24.05, 32.28), "MD0N")
@@ -541,7 +541,8 @@ route("MD0N", [(14.7, 32.28), (14.7, 34.35)], B)
 via((14.7, 34.35), "MD0N")
 route("MD0N", [(14.7, 34.35), (15.12, 34.35), (15.3, 34.8), JP["2"]])
 # MD0P: F along the F1/G2 bisector -> In2 south at x=22.2 -> F stub
-route("MD0P", [SP["F3"], (21.35, 20.45), (21.9, 20.5), (22.9, 20.95)], F, 0.15)
+via(SP["F3"], "MD0P", 0.3)
+route("MD0P", [SP["F3"], (21.5, 20.75), (22.9, 20.95)], IN3, 0.15)
 via((22.9, 20.95), "MD0P")
 route("MD0P", [(22.9, 20.95), (23.26, 20.95), (23.26, 22.18)], IN2)
 via((23.26, 22.18), "MD0P")
@@ -551,17 +552,17 @@ route("MD0P", [(21.7, 32.65), (21.7, 32.8), (15.85, 32.8)], IN2)
 via((15.85, 32.8), "MD0P")
 route("MD0P", [(15.85, 32.8), JP["3"]])
 # MD1N: F diagonal west of H5 -> In2 (west at y=25.6, south at x=16.6) -> F stub
-route("MD1N", [SP["F5"], (19.58, 20.68), (19.48, 20.96), (18.45, 22.85)])
+via(SP["F5"], "MD1N")
+route("MD1N", [SP["F5"], (19.3, 20.6), (19.2, 21.3), (18.9, 22.3), (18.45, 22.85)], B)
 via((18.45, 22.85), "MD1N")
 route("MD1N", [(18.45, 22.85), (18.45, 25.6), (16.6, 25.6), (16.6, 31.9)], IN2)
 via((16.6, 31.9), "MD1N")
 route("MD1N", [(16.6, 31.9), JP["5"]])
 # MD1P: F diagonal -> In2 (jog east at y=22.2, south at x=20.25, west at y=26.8/28.5) -> F stub
-route("MD1P", [SP["H5"], (20.02, 20.9), (19.97, 21.12)])
-via((19.97, 21.12), "MD1P")
-route("MD1P", [(19.97, 21.12), (19.97, 22.22), (20.95, 22.22)], IN2)
+via(SP["H5"], "MD1P")
+route("MD1P", [SP["H5"], (20.15, 21.5), (20.5, 22.05), (20.95, 22.22)], IN3)
 via((20.95, 22.22), "MD1P")
-route("MD1P", [(20.95, 22.22), (21.3, 22.22), (21.3, 21.68), (22.32, 21.68), (22.32, 26.4), (21.05, 26.4)], B)
+route("MD1P", [(20.95, 22.22), (21.2, 22.22), (21.2, 23.1), (22.32, 23.1), (22.32, 26.4), (21.05, 26.4)], B)
 via((21.05, 26.4), "MD1P")
 route("MD1P", [(21.05, 26.4), (18.2, 26.4)], IN2)
 via((18.2, 26.4), "MD1P")
@@ -597,7 +598,7 @@ via((18.15, 18.9), "GND")
 route("GND", [SP["B5"], SP["A6"]], F, 0.1)
 route("GND", [SP["B5"], SP["D5"]], F, 0.1)
 route("GND", [SP["G6"], (18.98, SP["G6"][1])], F, 0.1)
-via((20.92, 19.98), "GND")
+via((20.92, 19.98), "GND", 0.3)
 
 via((17.35, 22.68), "GND")
 via((24.8, 19.45), "GND")
@@ -680,17 +681,19 @@ route("AVDD", [(19.75, 16.9), (18.3, 16.9), (18.3, 17.55), (r6p1[0], 17.55), r6p
 
 # ---- DVDD: U4 out -> B -> F east feed into F1; C4-E4 chain; C22 ----
 dv_out = pad_pos(FPS["U4"], "5")
-via((20.35, 5.05), "DVDD")
-route("DVDD", [dv_out, (20.42, dv_out[1])], F, 0.25)
-route("DVDD", [(20.42, 5.05), (20.42, 21.28), (22.6, 21.28), (22.6, 21.9)], B, 0.2)
-via((22.6, 21.9), "DVDD")
-route("DVDD", [(22.6, 21.9), (22.6, 22.1), (21.98, 22.1)], IN2, 0.2)
+via((21.7, 5.05), "DVDD")
+route("DVDD", [dv_out, (21.7, dv_out[1])], F, 0.25)
+route("DVDD", [(21.7, 5.05), (21.7, 21.28), (22.5, 21.85)], B, 0.2)
+via((22.5, 21.85), "DVDD")
+route("DVDD", [(22.5, 21.85), (22.5, 22.1), (21.98, 22.1)], IN2, 0.2)
 
-route("DVDD", [SP["F1"], (21.35, 19.95), (21.16, 19.66), SP["C4"]], F, 0.1)
+via(SP["C4"], "DVDD")
+via(SP["F1"], "DVDD")
+route("DVDD", [SP["C4"], (20.3, 19.55), (20.3, 19.98)], B, 0.15)
+route("DVDD", [SP["F1"], (21.7, 20.28)], B, 0.2)
 route("DVDD", [SP["C4"], SP["E4"]], F, 0.1)
-route("DVDD", [SP["E4"], (20.08, 20.0)], F, 0.1)
-via((20.08, 20.0), "DVDD")
-route("DVDD", [(20.08, 20.0), (20.38, 19.98), (20.38, 21.28), (20.42, 21.28)], B, 0.15)
+via(SP["E4"], "DVDD")
+route("DVDD", [SP["E4"], (20.3, 19.98), (20.3, 20.9), (21.7, 20.9)], B, 0.15)
 via((21.98, 22.1), "DVDD")
 route("DVDD", [(21.98, 22.1), (22.84, 22.1), (22.84, 21.7), (24.08, 21.7), pad_pos(FPS["C22"], "1")], F, 0.15)
 
@@ -698,11 +701,15 @@ route("DVDD", [(21.98, 22.1), (22.84, 22.1), (22.84, 21.7), (24.08, 21.7), pad_p
 do_out = pad_pos(FPS["U3"], "5")
 via((13.8, 7.05), "DOVDD")
 route("DOVDD", [do_out, (13.8, do_out[1]), (13.8, 7.05)], F, 0.25)
-route("DOVDD", [(13.8, 7.05), (13.8, 9), (19.8, 9), (19.8, 19.02), (20.5, 19.02), (20.5, 21.1), (21.4, 21.1), (21.4, 22.68), (27.1, 22.68)], IN2, 0.2)
+route("DOVDD", [(13.8, 7.05), (13.8, 9)], IN2, 0.2)
 via((27.1, 22.68), "DOVDD")
 route("DOVDD", [(27.1, 22.68), (27.1, 22.6), (29.03, 22.6)], B, 0.2)
+route("DOVDD", [(13.8, 7.05), (12.6, 7.05), (12.6, 24.3), (12.3, 24.3)], B, 0.2)
+via((12.3, 24.3), "DOVDD")
+route("DOVDD", [(12.3, 24.3), (18.2, 23.65), (19.8, 23.45), (20.9, 23.45), (21.6, 22.65)], IN3, 0.2)
 via((29.03, 22.6), "DOVDD")
 route("DOVDD", [(29.03, 22.6), (29.85, 22.6)], IN2, 0.2)
+route("DOVDD", [(21.6, 22.68), (27.1, 22.68)], IN2, 0.2)
 via((21.6, 22.65), "DOVDD")
 route("DOVDD", [SP["H1"], (21.58, 21.5), (21.6, 22.65)], F, 0.2)
 route("DOVDD", [do_out, (11.5, do_out[1]), (11.5, 11.8), (pad_pos(FPS["C32"], "1")[0], 11.8), pad_pos(FPS["C32"], "1")], F, 0.15)
@@ -759,7 +766,7 @@ route("IO1_CLK", [(25.8, 14.9), sj1_3], F, 0.15)
 # ---- I2C level shift ----
 route("SDA_1V8", [SP["C2"], (21.06, 19.16)], F, 0.15)
 via((21.06, 19.16), "SDA_1V8")
-route("SDA_1V8", [(21.06, 19.16), (21.06, 19.36), (22.45, 19.36), (22.45, 19.55), (22.62, 19.9)], B, 0.15)
+route("SDA_1V8", [(21.06, 19.16), (21.06, 19.36), (22.45, 19.36), (22.45, 19.55), (22.62, 19.9)], IN3, 0.15)
 via((22.62, 19.9), "SDA_1V8")
 route("SDA_1V8", [pad_pos(FPS["R2"], "2"), (24.5, pad_pos(FPS["R2"], "2")[1])], F, 0.15)
 via((24.5, pad_pos(FPS["R2"], "2")[1]), "SDA_1V8")
@@ -767,11 +774,8 @@ route("SDA_1V8", [(22.62, 19.9), (22.6, 20.05), (23.15, 20.18), (24.5, 20.42), (
 route("SDA_1V8", [(24.5, pad_pos(FPS["R2"], "2")[1]), (24.5, pad_pos(FPS["Q1"], "2")[1]), (25.55, pad_pos(FPS["Q1"], "2")[1])], B, 0.15)
 via((25.55, pad_pos(FPS["Q1"], "2")[1]), "SDA_1V8")
 route("SDA_1V8", [(25.55, pad_pos(FPS["Q1"], "2")[1]), pad_pos(FPS["Q1"], "2")], F, 0.15)
-route("SCL_1V8", [SP["D3"], (20.55, 19.9), (20.24, 20.28), (19.9, 20.52), (19.76, 20.62), (19.62, 20.9), (19.5, 21.42), (19.64, 21.85)], F, 0.1)
-via((19.64, 21.85), "SCL_1V8")
-route("SCL_1V8", [(19.64, 21.85), (19.64, 31.9)], B, 0.15)
-via((19.64, 31.9), "SCL_1V8")
-route("SCL_1V8", [(19.64, 31.9), (24.6, 31.9), (24.6, 31.95)], IN2, 0.15)
+via(SP["D3"], "SCL_1V8", 0.3)
+route("SCL_1V8", [SP["D3"], (21.05, 19.62), (21.75, 19.95), (22.22, 20.36)], IN3, 0.1)
 via((24.6, 31.95), "SCL_1V8")
 route("SCL_1V8", [(24.6, 31.95), (24.55, 31.95), (24.55, 33.2)], B, 0.15)
 via((24.55, 33.2), "SCL_1V8")
@@ -788,9 +792,9 @@ route("SCL_1V8", [(29.72, 19.3), (29.72, 18.35)], IN2, 0.1)
 via((29.72, 18.35), "SCL_1V8")
 route("SCL_1V8", [(29.72, 18.35), (29.72, 16.1), (25.3, 16.1), (25.3, 18.35)], B, 0.1)
 via((25.3, 18.35), "SCL_1V8")
-route("SCL_1V8", [(25.3, 18.35), (22.34, 18.6), (22.34, 19.2), (22.28, 19.9), (22.28, 20.1), (22.34, 20.26)], IN2, 0.1)
-via((22.34, 20.26), "SCL_1V8")
-route("SCL_1V8", [(22.34, 20.26), (22.1, 20.32), (22.1, 20.6), (23.25, 20.6), (23.25, 21.6), (22.95, 21.6), (22.9, 21.6), (22.9, 22.5), (23.05, 22.5), (23.05, 30.0), (22.05, 30.0), (22.05, 31.8), (22.0, 31.8)], B, 0.1)
+route("SCL_1V8", [(25.3, 18.35), (22.34, 18.6), (22.34, 19.2), (22.28, 19.9), (22.28, 20.1), (22.22, 20.36)], IN2, 0.1)
+via((22.22, 20.36), "SCL_1V8")
+route("SCL_1V8", [(22.22, 20.36), (22.1, 20.32), (22.1, 20.6), (23.25, 20.6), (23.25, 21.6), (22.95, 21.6), (22.9, 21.6), (22.9, 22.5), (23.05, 22.5), (23.05, 30.0), (22.05, 30.0), (22.05, 31.8), (22.0, 31.8)], B, 0.1)
 via((22.0, 31.8), "SCL_1V8")
 route("SCL_1V8", [(22.0, 31.8), (24.6, 31.78), (24.6, 31.95)], IN2, 0.1)
 q1d = pad_pos(FPS["Q1"], "3")
@@ -873,7 +877,7 @@ for a, b in [((0, 0), (40, 0)), ((40, 0), (40, 40)), ((40, 40), (0, 40)), ((0, 4
     s.SetLayer(pcbnew.Edge_Cuts)
     s.SetWidth(MM(0.1))
     board.Add(s)
-for layer in (F, IN1, B):
+for layer in (F, IN1, IN4, B):
     z = pcbnew.ZONE(board)
     z.SetLayer(layer)
     z.SetNetCode(nets["GND"])
@@ -915,15 +919,21 @@ for _ref, _pos in {"U1": (20.04, 16.55), "U7": (32.6, 22.6), "U8": (31.5, 32.3),
 
 ds = board.GetDesignSettings()
 ds.m_TrackMinWidth = MM(0.09)
-ds.m_ViasMinSize = MM(0.45)
+ds.m_ViasMinSize = MM(0.35)
+ds.m_ViasMinAnnularWidth = MM(0.05)
 ds.m_ViasMinDrill = MM(0.2)
 ds.m_MinClearance = MM(0.09)
 board.Save(os.path.join(HERE, PROJ + ".kicad_pcb"))
+# fresh BOARD() drops m_ViasMinAnnularWidth on Save (KiCad 10 quirk):
+# reload, set, re-save so the 0.05 annular rule (JLC POFV 0.2/0.35) persists
+_b2 = pcbnew.LoadBoard(os.path.join(HERE, PROJ + ".kicad_pcb"))
+_b2.GetDesignSettings().m_ViasMinAnnularWidth = MM(0.05)
+_b2.Save(os.path.join(HERE, PROJ + ".kicad_pcb"))
 print("pcb written")
 
 pro = {
     "board": {"design_settings": {"defaults": {}, "rules": {
-        "min_track_width": 0.09, "min_via_diameter": 0.4, "min_via_drill": 0.2,
+        "min_track_width": 0.09, "min_via_diameter": 0.3, "min_via_drill": 0.2, "min_via_annular_width": 0.05,
         "min_through_hole_diameter": 0.2, "min_microvia_diameter": 0.3,
         "min_microvia_drill": 0.1, "min_hole_clearance": 0.1,
         "min_hole_to_hole": 0.15}}, "layer_presets": [], "viewports": []},
