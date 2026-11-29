@@ -58,47 +58,47 @@
      45,
      45
     ],
-    "diameter": 14
+    "diameter": 58
    }
   },
   {
    "command": "sketch.circle.center",
    "params": {
     "center": [
-     61.26,
-     61.26
+     13,
+     13
     ],
-    "diameter": 2.5
+    "diameter": 3.4
    }
   },
   {
    "command": "sketch.circle.center",
    "params": {
     "center": [
-     28.74,
-     61.26
+     77,
+     13
     ],
-    "diameter": 2.5
+    "diameter": 3.4
    }
   },
   {
    "command": "sketch.circle.center",
    "params": {
     "center": [
-     28.74,
-     28.74
+     13,
+     77
     ],
-    "diameter": 2.5
+    "diameter": 3.4
    }
   },
   {
    "command": "sketch.circle.center",
    "params": {
     "center": [
-     61.26,
-     28.74
+     77,
+     77
     ],
-    "diameter": 2.5
+    "diameter": 3.4
    }
   },
   {
