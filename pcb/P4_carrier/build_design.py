@@ -11,7 +11,11 @@ whole power chain for one Tenmou node:
       -> bulk 1000uF/25V + 10uF -> Nch MOSFET low-side switch
       -> TB111 screw-terminal ring output (FRS5CC), strobe from J8 pin10
 
-Board: 86x68mm, 2-layer. The 32088 header numbering is consecutive
+Board: 78x63mm, 2-layer (long side shrunk 86 -> 78mm on 2026-11-29
+to fit the 79.5mm case depth with the board lying on the case bottom
+and the module RJ45 facing the rear panel; the 78mm-long module now
+spans the full board width, flush with both side edges). The 32088
+header numbering is consecutive
 per column (left column 1-20, right column 21-40, counted from the
 RJ45 end) - NOT the usual interleaved 2x20 numbering - so J8 is a
 custom programmatic footprint whose pad numbers are the module's
@@ -730,7 +734,7 @@ def _fp_rect(fp, layer, x1, y1, x2, y2, width=0.12):
 
 
 
-J8_POS = (26.26, 30.61)
+J8_POS = (22.26, 30.61)
 j8 = _new_fp("HDR_2x20_P4", "J8", VAL_OF["J8"], J8_POS)
 J8_NETS = {3: "GND", 8: "GND", 13: "GND", 18: "GND", 23: "GND",
            28: "GND", 33: "GND", 38: "GND", 39: "VSYS", 40: "VBUS",
@@ -739,8 +743,8 @@ for k in range(1, 21):
     _pth(j8, k, (k - 1) * 2.54, 0, J8_NETS.get(k), rect=(k == 1))
 for k in range(21, 41):
     _pth(j8, k, (k - 21) * 2.54, 17.78, J8_NETS.get(k))
-_fp_rect(j8, pcbnew.F_CrtYd, -22.26, -1.61, 55.74, 19.39)
-_fp_rect(j8, pcbnew.F_SilkS, -22.26, -1.61, 55.74, 19.39)
+_fp_rect(j8, pcbnew.F_CrtYd, -22.11, -1.46, 55.59, 19.24)
+_fp_rect(j8, pcbnew.F_SilkS, -21.96, -1.31, 55.44, 19.09)
 _dot = pcbnew.PCB_SHAPE(j8)
 _dot.SetShape(pcbnew.SHAPE_T_CIRCLE)
 _dc = _abs(j8, -1.6, 0)
@@ -751,21 +755,21 @@ _dot.SetLayer(pcbnew.F_SilkS)
 _dot.SetWidth(MM(0.12))
 _dot.SetFilled(True)
 j8.Add(_dot)
-j8.Reference().SetPosition(pcbnew.VECTOR2I(MM(43), MM(35.5)))
-j8.Value().SetPosition(pcbnew.VECTOR2I(MM(43), MM(42.5)))
+j8.Reference().SetPosition(pcbnew.VECTOR2I(MM(39), MM(35.5)))
+j8.Value().SetPosition(pcbnew.VECTOR2I(MM(39), MM(42.5)))
 j8.Value().SetVisible(False)
 
 
 
 
 
-SJ1_POS = (73.26, 54)
+SJ1_POS = (69.26, 54)
 sj1 = _new_fp("HDR_1x03_P2.54", "SJ1", VAL_OF["SJ1"], SJ1_POS)
 _pth(sj1, 1, 2.54, 0, "VBUS", size=1.7, drill=1.0)
 _pth(sj1, 2, 0, 0, "+5V_IN", size=1.7, drill=1.0)
 _pth(sj1, 3, -2.54, 0, "VSYS", size=1.7, drill=1.0)
 _fp_rect(sj1, pcbnew.F_CrtYd, -3.81, -1.27, 3.81, 1.27)
-sj1.Reference().SetPosition(pcbnew.VECTOR2I(MM(73.26), MM(51.3)))
+sj1.Reference().SetPosition(pcbnew.VECTOR2I(MM(69.26), MM(51.3)))
 sj1.Value().SetVisible(False)
 
 
@@ -841,7 +845,7 @@ for i, (lx, ly) in enumerate([(4.5, 20.5), (4.5, 23.0),
     _npth(lh, i + 1, -lx, ly, 1.8)
 for i, lx in enumerate([12.46, 15.0, 17.54]):
     _npth(lh, i + 5, -lx, 3.0, 1.8)
-lh.Reference().SetPosition(pcbnew.VECTOR2I(MM(16), MM(11.5)))
+lh.Reference().SetPosition(pcbnew.VECTOR2I(MM(16), MM(14.5)))
 lh.Value().SetVisible(False)
 c1 = add_fp("Capacitor_THT", "CP_Radial_D10.0mm_P5.00mm",
             "C1", VAL_OF["C1"], (50, 8), 270, {"1": "+12V", "2": "GND"})
@@ -855,7 +859,7 @@ c2.Reference().SetPosition(pcbnew.VECTOR2I(MM(60), MM(5.4)))
 q1 = add_fp("Package_TO_SOT_SMD", "SOT-23",
             "Q1", VAL_OF["Q1"], (64, 6), 0,
             {"1": "GATE", "2": "GND", "3": "DRAIN"})
-q1.Reference().SetPosition(pcbnew.VECTOR2I(MM(67.4), MM(6)))
+q1.Reference().SetPosition(pcbnew.VECTOR2I(MM(65.5), MM(3.3)))
 r1 = add_fp("Resistor_THT", "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
             "R1", VAL_OF["R1"], (61.5, 9.5), 270,
             {"1": "GATE", "2": "STROBE"})
@@ -865,21 +869,21 @@ r2 = add_fp("Resistor_THT", "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
             {"1": "GATE", "2": "GND"})
 r2.Reference().SetPosition(pcbnew.VECTOR2I(MM(55.2), MM(13.5)))
 r3 = add_fp("Resistor_THT", "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
-            "R3", VAL_OF["R3"], (67.69, 19), 0,
+            "R3", VAL_OF["R3"], (63.5, 21), 0,
             {"1": "+12V", "2": "LED_A"})
-r3.Reference().SetPosition(pcbnew.VECTOR2I(MM(67.69), MM(21.8)))
+r3.Reference().SetPosition(pcbnew.VECTOR2I(MM(63.5), MM(17.9)))
 d1 = add_fp("LED_THT", "LED_D3.0mm",
-            "D1", VAL_OF["D1"], (79, 19), 270,
+            "D1", VAL_OF["D1"], (74.5, 21), 270,
             {LED_A: "LED_A", LED_K: "GND"})
-d1.Reference().SetPosition(pcbnew.VECTOR2I(MM(79), MM(15.4)))
+d1.Reference().SetPosition(pcbnew.VECTOR2I(MM(73), MM(16.6)))
 
 
 
-j2 = _new_fp("TB111_1x02_P5.08", "J2", VAL_OF["J2"], (81, 12))
+j2 = _new_fp("TB111_1x02_P5.08", "J2", VAL_OF["J2"], (74, 12))
 _pth(j2, 1, 0, 0, "+12V", size=2.6, drill=1.4)
 _pth(j2, 2, 0, -5.08, "DRAIN", size=2.6, drill=1.4)
 _fp_rect(j2, pcbnew.F_CrtYd, -7.5, -7.68, 3.5, 2.6)
-j2.Reference().SetPosition(pcbnew.VECTOR2I(MM(76), MM(3.4)))
+j2.Reference().SetPosition(pcbnew.VECTOR2I(MM(68.5), MM(3.2)))
 j2.Value().SetVisible(False)
 
 
@@ -904,7 +908,7 @@ for i, (hx, hy) in enumerate([(4, -1), (28, -1), (4, 23), (28, 23)]):
 
 
 
-for i, (hx, hy) in enumerate([(82, -1), (4, 54), (82, 54)]):
+for i, (hx, hy) in enumerate([(74, -1), (4, 54), (58, 54)]):
     h = add_fp("MountingHole", "MountingHole_3.2mm_M3",
                "H%d" % (i + 5), "", (hx, hy), 0)
     h.Reference().SetVisible(False)
@@ -921,16 +925,15 @@ for _fp in board.GetFootprints():
 
 
 
-track(pad_pos(j8, "40"), (75.8, 50.6), 0.6, "VBUS")
-track((75.8, 50.6), pad_pos(sj1, "1"), 0.6, "VBUS")
-track(pad_pos(j8, "39"), (70.72, 50.6), 0.6, "VSYS")
-track((70.72, 50.6), pad_pos(sj1, "3"), 0.6, "VSYS")
+track(pad_pos(j8, "40"), (71.8, 50.6), 0.6, "VBUS")
+track((71.8, 50.6), pad_pos(sj1, "1"), 0.6, "VBUS")
+track(pad_pos(j8, "39"), (66.72, 50.6), 0.6, "VSYS")
+track((66.72, 50.6), pad_pos(sj1, "3"), 0.6, "VSYS")
 
-track(pad_pos(sj1, "2"), (73.26, 56.8), 0.8, "+5V_IN")
-track((73.26, 56.8), (77.5, 56.8), 0.8, "+5V_IN")
-track((77.5, 56.8), (77.5, 23), 0.6, "+5V_IN")
-track((77.5, 23), (62, 23), 0.8, "+5V_IN")
-track((62, 23), pad_pos(f1, "1"), 0.8, "+5V_IN")
+track(pad_pos(sj1, "2"), (69.26, 56.8), 0.8, "+5V_IN")
+track((69.26, 56.8), (76.5, 56.8), 0.8, "+5V_IN")
+track((76.5, 56.8), (76.5, 26), 0.6, "+5V_IN")
+track((76.5, 26), pad_pos(f1, "1"), 0.8, "+5V_IN")
 
 
 
@@ -950,26 +953,25 @@ via((46.5, 10.08), "+12V")
 
 
 track((46.5, 10.08), (46.5, 0), 1.0, "+12V", pcbnew.B_Cu)
-track((46.5, 0), (76, 0), 1.0, "+12V", pcbnew.B_Cu)
+track((46.5, 0), (70.5, 0), 1.0, "+12V", pcbnew.B_Cu)
 track((55, 0), (55, 8), 1.0, "+12V", pcbnew.B_Cu)
 track((55, 8), pad_pos(c1, "1"), 1.0, "+12V", pcbnew.B_Cu)
 track(pad_pos(c2, "1"), (58.75, 0), 1.0, "+12V", pcbnew.B_Cu)
-track((76, 0), (76, 12), 1.0, "+12V", pcbnew.B_Cu)
-track((76, 12), pad_pos(j2, "1"), 1.0, "+12V", pcbnew.B_Cu)
+track((70.5, 0), (70.5, 12), 1.0, "+12V", pcbnew.B_Cu)
+track((70.5, 12), pad_pos(j2, "1"), 1.0, "+12V", pcbnew.B_Cu)
 
-track(pad_pos(r3, "1"), (67.69, 8), 0.5, "+12V")
-track((67.69, 8), (76, 8), 0.5, "+12V")
-via((76, 8), "+12V")
-track(pad_pos(r3, "2"), pad_pos(d1, LED_A), 0.5, "LED_A")
-track(pad_pos(d1, LED_K), (82.5, 21.54), 0.5, "GND")
-via((82.5, 21.54), "GND")
+track(pad_pos(r3, "1"), (66, 21), 0.5, "+12V")
+track((66, 21), (66, 8), 0.5, "+12V")
+track((66, 8), (70.5, 8), 0.5, "+12V")
+via((70.5, 8), "+12V")
+track(pad_pos(r3, "2"), (71.12, 23.54), 0.5, "LED_A")
+track((71.12, 23.54), pad_pos(d1, LED_A), 0.5, "LED_A")
+track(pad_pos(d1, LED_K), (74.5, 17), 0.5, "GND")
+via((74.5, 17), "GND")
 
 
-track(pad_pos(q1, "3"), (72, 6), 1.0, "DRAIN")
-track((72, 6), (72, 2), 1.0, "DRAIN")
-track((72, 2), (83.6, 2), 1.0, "DRAIN")
-track((83.6, 2), (83.6, 6.92), 1.0, "DRAIN")
-track((83.6, 6.92), pad_pos(j2, "2"), 1.0, "DRAIN")
+track(pad_pos(q1, "3"), (74, 6), 1.0, "DRAIN")
+track((74, 6), pad_pos(j2, "2"), 1.0, "DRAIN")
 
 track(pad_pos(q1, "1"), (61.5, 5.05), 0.4, "GATE")
 track((61.5, 5.05), pad_pos(r1, "1"), 0.4, "GATE")
@@ -982,16 +984,16 @@ via((63.06, 10.5), "GND")
 track(pad_pos(r1, "2"), (61.5, 21), 0.4, "STROBE")
 track((61.5, 21), (59.8, 21), 0.4, "STROBE")
 track((59.8, 21), (59.8, 27.3), 0.4, "STROBE")
-track((59.8, 27.3), (49.12, 27.3), 0.4, "STROBE")
-track((49.12, 27.3), pad_pos(j8, "10"), 0.4, "STROBE")
+track((59.8, 27.3), (45.12, 27.3), 0.4, "STROBE")
+track((45.12, 27.3), pad_pos(j8, "10"), 0.4, "STROBE")
 
-for p in [(2.5, 27), (84, 27), (36, -3), (84.5, -3.5)]:
+for p in [(2.5, 27), (74, 27), (36, -3), (68, -3.5)]:
     via(p, "GND")
 
 
 
-for a, b in [((0, -5), (86, -5)), ((86, -5), (86, 58)),
-             ((86, 58), (0, 58)), ((0, 58), (0, -5))]:
+for a, b in [((0, -5), (78, -5)), ((78, -5), (78, 58)),
+             ((78, 58), (0, 58)), ((0, 58), (0, -5))]:
     s = pcbnew.PCB_SHAPE(board)
     s.SetShape(pcbnew.SHAPE_T_SEGMENT)
     s.SetStart(pcbnew.VECTOR2I(MM(a[0]), MM(a[1])))
@@ -1019,7 +1021,7 @@ for layer in (pcbnew.F_Cu, pcbnew.B_Cu):
     z.SetLocalClearance(MM(0.25))
     z.SetMinThickness(MM(0.25))
     chain = pcbnew.SHAPE_LINE_CHAIN()
-    for (cx, cy) in [(0.3, -4.7), (85.7, -4.7), (85.7, 57.7), (0.3, 57.7)]:
+    for (cx, cy) in [(0.3, -4.7), (77.7, -4.7), (77.7, 57.7), (0.3, 57.7)]:
         chain.Append(MM(cx), MM(cy))
     chain.SetClosed(True)
     z.Outline().AddOutline(chain)
@@ -1054,11 +1056,11 @@ def silk_b(text, pos, size=0.9):
 
 silk("BOOST MODULE (AE-LMR62421)", (3, 12.2), 1.0)
 silk("CAP SIDE", (10.8, 24.3), 0.8)
-silk("ESP32-P4-POE-ETH (32088)", (33, 40.5), 1.2)
-silk("VBUS", (76.6, 54), 0.8)
-silk("VSYS", (66.8, 54), 0.8)
-silk("R+", (75.6, 12), 0.8)
-silk("R-", (75.6, 6.92), 0.8)
+silk("ESP32-P4-POE-ETH (32088)", (29, 40.5), 1.2)
+silk("VBUS", (72.6, 54), 0.8)
+silk("VSYS", (62.8, 54), 0.8)
+silk("R+", (68.6, 12), 0.8)
+silk("R-", (68.6, 6.92), 0.8)
 silk("MAX 18V", (44, -0.8), 0.9)
 
 
