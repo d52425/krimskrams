@@ -4,11 +4,13 @@
    "defaults": {},
    "rules": {
     "min_track_width": 0.09,
-    "min_via_diameter": 0.45,
+    "min_via_diameter": 0.4,
     "min_via_drill": 0.2,
     "min_through_hole_diameter": 0.2,
     "min_microvia_diameter": 0.3,
-    "min_microvia_drill": 0.1
+    "min_microvia_drill": 0.1,
+    "min_hole_clearance": 0.1,
+    "min_hole_to_hole": 0.15
    }
   },
   "layer_presets": [],
@@ -38,7 +40,7 @@
   "classes": [
    {
     "bus_width": 12,
-    "clearance": 0.15,
+    "clearance": 0.1,
     "diff_pair_gap": 0.15,
     "diff_pair_via_gap": 0.15,
     "diff_pair_width": 0.1,
