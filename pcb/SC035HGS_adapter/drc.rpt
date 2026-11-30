@@ -1,40 +1,8 @@
 ** Drc report for SC035HGS_adapter.kicad_pcb **
-** Created on 2026-11-30T22:10:21 **
+** Created on 2026-11-30T22:48:09 **
 ** Report includes: Errors, Warnings **
 
-** Found 38 DRC violations **
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
-    @(20.5000 mm, 10.7000 mm): Footprint R4
-    @(18.6000 mm, 8.8000 mm): Footprint U2
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
-    @(20.5000 mm, 10.7000 mm): Footprint R4
-    @(18.6000 mm, 11.8000 mm): Footprint C32
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
-    @(11.5000 mm, 8.0000 mm): Footprint U3
-    @(17.5000 mm, 4.4000 mm): Footprint J1
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
-    @(19.6000 mm, 26.8500 mm): Footprint C41
-    @(21.5000 mm, 26.8000 mm): Footprint Q1
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
-    @(17.5000 mm, 4.4000 mm): Footprint J1
-    @(18.6000 mm, 8.8000 mm): Footprint U2
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
-    @(10.0000 mm, 13.5000 mm): Footprint R5
-    @(11.5000 mm, 12.1000 mm): Footprint C33
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
-    @(2.2000 mm, 12.0000 mm): Footprint J3
-    @(5.0000 mm, 17.5000 mm): Footprint C20
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
-    @(17.5000 mm, 30.5500 mm): Footprint J2
-    @(21.5000 mm, 26.8000 mm): Footprint Q1
+** Found 35 DRC violations **
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
     @(27.5000 mm, 27.5000 mm): Footprint Q2
@@ -45,84 +13,96 @@
     @(20.6000 mm, 24.6000 mm): Footprint R2
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
+    @(18.3000 mm, 16.1000 mm): Footprint C1
+    @(16.0000 mm, 14.8000 mm): Footprint C24
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(18.6000 mm, 8.8000 mm): Footprint U2
+    @(17.5000 mm, 4.4000 mm): Footprint J1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(18.6000 mm, 8.8000 mm): Footprint U2
+    @(19.9000 mm, 10.9000 mm): Footprint R4
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(17.5000 mm, 4.4000 mm): Footprint J1
+    @(11.3000 mm, 8.0000 mm): Footprint U3
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(17.5000 mm, 30.5500 mm): Footprint J2
     @(21.5000 mm, 26.8000 mm): Footprint Q1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(19.9000 mm, 10.9000 mm): Footprint R4
+    @(18.6000 mm, 11.9500 mm): Footprint C32
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(21.0000 mm, 23.5000 mm): Footprint R9
     @(20.6000 mm, 24.6000 mm): Footprint R2
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
     @(20.6000 mm, 24.6000 mm): Footprint R2
-    @(21.0000 mm, 23.5000 mm): Footprint R9
+    @(21.5000 mm, 26.8000 mm): Footprint Q1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(12.6000 mm, 11.3000 mm): Footprint C33
+    @(9.9000 mm, 10.9000 mm): Footprint R5
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(7.0000 mm, 12.6000 mm): Footprint C2
+    @(6.0000 mm, 11.3000 mm): Footprint C31
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(4.4000 mm, 16.6000 mm): Footprint C30
+    @(2.2000 mm, 12.0000 mm): Footprint J3
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
     @(0.0000 mm, 0.0000 mm): Segment on Edge.Cuts
     @(24.5000 mm, 1.2000 mm): PCB text 'SC035HGS ADAPTER v1' on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(10.0500 mm, 6.4900 mm): Polygon of U3 on F.Silkscreen
     @(10.1000 mm, 6.2500 mm): Segment of J1 on F.Silkscreen
+    @(9.8500 mm, 6.4900 mm): Polygon of U3 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(27.0627 mm, 12.0775 mm): Segment of R3 on F.Silkscreen
     @(19.3000 mm, 12.4000 mm): PCB text 'SJ1 XO/HOST' on F.Silkscreen
+    @(27.0627 mm, 12.0775 mm): Segment of R3 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(26.5000 mm, 29.5000 mm): PCB text 'J2 HOST' on F.Silkscreen
-    @(28.2600 mm, 29.0600 mm): Segment of Q2 on F.Silkscreen
+    @(20.3627 mm, 24.0775 mm): Segment of R2 on F.Silkscreen
+    @(20.7627 mm, 24.0225 mm): Segment of R9 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(20.7400 mm, 25.2400 mm): Segment of Q1 on F.Silkscreen
     @(20.3627 mm, 25.1225 mm): Segment of R2 on F.Silkscreen
+    @(20.7400 mm, 25.2400 mm): Segment of Q1 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
     @(20.7400 mm, 25.2900 mm): Segment of Q1 on F.Silkscreen
     @(20.3627 mm, 25.1225 mm): Segment of R2 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(20.7627 mm, 24.0225 mm): Segment of R9 on F.Silkscreen
-    @(20.3627 mm, 24.0775 mm): Segment of R2 on F.Silkscreen
+    @(28.2600 mm, 29.0600 mm): Segment of Q2 on F.Silkscreen
+    @(26.5000 mm, 29.5000 mm): PCB text 'J2 HOST' on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(2.0000 mm, 2.6000 mm): PCB text 'J1 MODULE' on F.Silkscreen
     @(3.0000 mm, 3.0000 mm): NPTH pad of MH1
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(11.5000 mm, 5.6000 mm): Reference field of U3
+    @(11.3000 mm, 5.6000 mm): Reference field of U3
     @(10.7500 mm, 5.7500 mm): Pad SH [<no net>] of J1 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(11.5000 mm, 5.6000 mm): Reference field of U3
-    @(12.2500 mm, 5.8500 mm): Pad 23 [DVDD] of J1 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(10.5900 mm, 6.4400 mm): Segment of U3 on F.Silkscreen
-    @(10.7500 mm, 5.7500 mm): Pad SH [<no net>] of J1 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(10.5900 mm, 6.4400 mm): Segment of U3 on F.Silkscreen
-    @(12.2500 mm, 5.8500 mm): Pad 23 [DVDD] of J1 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(10.5900 mm, 6.4900 mm): Segment of U3 on F.Silkscreen
-    @(10.7500 mm, 5.7500 mm): Pad SH [<no net>] of J1 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(12.4100 mm, 6.4400 mm): Segment of U3 on F.Silkscreen
+    @(11.3000 mm, 5.6000 mm): Reference field of U3
     @(12.2500 mm, 5.8500 mm): Pad 23 [DVDD] of J1 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(19.3000 mm, 12.4000 mm): PCB text 'SJ1 XO/HOST' on F.Silkscreen
-    @(23.1250 mm, 12.6000 mm): Pad 1 [EN_DVDD] of C1 on F.Cu
+    @(19.3750 mm, 11.9500 mm): Pad 2 [GND] of C32 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(19.3000 mm, 12.4000 mm): PCB text 'SJ1 XO/HOST' on F.Silkscreen
-    @(19.3750 mm, 11.8000 mm): Pad 2 [GND] of C32 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(19.5100 mm, 10.3100 mm): Segment of U2 on F.Silkscreen
-    @(19.6750 mm, 10.7000 mm): Pad 1 [DOVDD] of R4 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(19.5100 mm, 10.3600 mm): Segment of U2 on F.Silkscreen
-    @(19.6750 mm, 10.7000 mm): Pad 1 [DOVDD] of R4 on F.Cu
+    @(19.6627 mm, 11.4225 mm): Segment of R4 on F.Silkscreen
+    @(19.3750 mm, 11.9500 mm): Pad 2 [GND] of C32 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(18.6000 mm, 6.4000 mm): Reference field of U2
@@ -133,28 +113,36 @@
     @(19.2500 mm, 5.8500 mm): Pad 9 [MD0N] of J1 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(19.3000 mm, 12.4000 mm): PCB text 'SJ1 XO/HOST' on F.Silkscreen
-    @(24.6750 mm, 12.6000 mm): Pad 2 [GND] of C1 on F.Cu
+    @(10.3900 mm, 6.4400 mm): Segment of U3 on F.Silkscreen
+    @(12.2500 mm, 5.8500 mm): Pad 23 [DVDD] of J1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.3900 mm, 6.4400 mm): Segment of U3 on F.Silkscreen
+    @(10.7500 mm, 5.7500 mm): Pad SH [<no net>] of J1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(10.3900 mm, 6.4900 mm): Segment of U3 on F.Silkscreen
+    @(10.7500 mm, 5.7500 mm): Pad SH [<no net>] of J1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(12.2100 mm, 6.4400 mm): Segment of U3 on F.Silkscreen
+    @(12.2500 mm, 5.8500 mm): Pad 23 [DVDD] of J1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(3.5800 mm, 13.2700 mm): Segment of J3 on F.Silkscreen
+    @(3.6250 mm, 16.6000 mm): Pad 1 [+3V3] of C30 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(19.3000 mm, 12.4000 mm): PCB text 'SJ1 XO/HOST' on F.Silkscreen
     @(26.4750 mm, 12.6000 mm): Pad 1 [DOVDD] of R3 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(30.0000 mm, 25.9000 mm): Reference field of U5
-    @(28.9800 mm, 26.5000 mm): Pad 2 [GND] of C23 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
     @(28.2600 mm, 25.9400 mm): Segment of Q2 on F.Silkscreen
     @(28.0200 mm, 26.5000 mm): Pad 1 [DOVDD] of C23 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(20.7400 mm, 27.1900 mm): Segment of Q1 on F.Silkscreen
-    @(20.3750 mm, 26.8500 mm): Pad 2 [GND] of C41 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(20.2000 mm, 26.4200 mm): Polygon of Q1 on F.Silkscreen
-    @(20.3750 mm, 26.8500 mm): Pad 2 [GND] of C41 on F.Cu
+    @(30.0000 mm, 25.9000 mm): Reference field of U5
+    @(28.9800 mm, 26.5000 mm): Pad 2 [GND] of C23 on F.Cu
 
 ** Found 0 unconnected pads **
 

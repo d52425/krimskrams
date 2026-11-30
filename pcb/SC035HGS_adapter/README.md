@@ -64,7 +64,7 @@ SC035HGS カメラモジュール（IADIY MCM03M180M7、24p FPC）を、Pi 5 系
 - ERC エラー 0、ネット 27/27 一致。
 - **KiCad 10.0.8 の kicad-cli DRC（ゾーン再充填あり）で実害違反 0 件**
   （clearance / shorting / crossing / unconnected / dangling /
-  sliver すべて 0）。残り 38 件はシルク・コートヤードの
+  sliver すべて 0）。残り 35 件はシルク・コートヤードの
   見た目項目のみ。
 - J1/J2 は当初案の水平タイプから垂直タイプ（Molex 501951）へ変更済み
   （2026-11-30）。
