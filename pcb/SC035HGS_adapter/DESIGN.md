@@ -1,14 +1,16 @@
 # SC035HGS adapter (IADIY MCM03M180M7 -> 22p host) — design notes
 
-Status (2026-11-30): circuit + schematic + floorplan + routing drafted in
-KiCad 10 via build_design.py (generator script).
+Status (2026-11-30): circuit + schematic + routing complete in
+KiCad 10 via build_design.py (generator script), board enlarged to
+35x35 mm and fully re-laid out (user decision 2026-11-30).
 ERC 0 errors. Board nets = 27/27 intended nets.
-DRC NOT yet clean: ~210 items total, of which shorting ~43 /
-tracks_crossing ~47 / clearance ~39; the rest is cosmetic
-(silk / courtyard / mask-bridge knock-ons). Remaining real violations
-concentrate in (a) the SE cluster around U4/U5/SJ2/Q1/Q2/R2/R3,
-(b) the MCLK/SDA/SJ1 corridor, (c) the MIPI B-layer fanout crossings.
-Not fabrication-ready. No order without user instruction.
+DRC clean of real violations: 0 clearance / 0 shorting /
+0 tracks_crossing / 0 unconnected / 0 dangling / 0 sliver.
+Remaining 34 items are cosmetic only (silk_over_copper 15,
+silk_overlap 10, silk_edge_clearance 5, courtyards_overlap 4).
+Electrically fabrication-ready as a prototype; the
+verify-on-real-hardware items below are still open.
+No order without user instruction.
 
 ## Circuit (as designed)
 - J1: module 24p FPC (MCM03M180M7 pinout per IADIY datasheet).
@@ -16,7 +18,8 @@ Not fabrication-ready. No order without user instruction.
   pin18 IO1 clock in, pin20/21 I2C 3V3, pin22 +3V3).
 - J3: aux header 1x5 (+3V3 / GND / TRIG in / NC / PWDN in).
 - Power: host +3V3 -> 3x TLV702 (AVDD 2.8 / DOVDD 1.8 / DVDD 1.5),
-  EN sequencing DVDD -> AVDD via RC chain (R4/C1, R5/C2).
+  EN sequencing DVDD -> AVDD via RC chain (R4/C1, R5/C2);
+  U2 (DOVDD) EN is tied to +3V3 directly.
 - Y1 24 MHz XO; SJ1 selects XO vs host IO1 clock into module MCLK.
 - I2C level shift Q1/Q2 BSS138 (3V3 <-> DOVDD), pull-ups R2/R3.
 - TRIG: J3 pin3 only (user decision 2026-11-30, separate input),
@@ -26,8 +29,10 @@ Not fabrication-ready. No order without user instruction.
   autonomous RC node (R6/R7 divider from AVDD + C3); R9 pull-down.
 
 ## Board
-30x30 mm, 4-layer (F / In1 GND / In2 / B), GND zones F+In1+B,
-vias 0.4/0.2, M2 holes at the corners.
+35x35 mm, 4-layer (F / In1 GND / In2 / B), GND zones F+In1+B,
+vias 0.4/0.2, M2 holes at the corners (3,3) (32,3) (3,32) (32,32).
+Connectors: J1 module FPC north edge, J2 host FPC south edge,
+J3 aux header west edge.
 
 ## Verify on real hardware / at order time
 - Module FPC contact side and pin-1 orientation vs J1 footprint.
