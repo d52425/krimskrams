@@ -8,11 +8,16 @@ SC035HGS カメラモジュール（IADIY MCM03M180M7、24p FPC）を、Pi 5 系
 
 ## 仕様・要点
 
-- J1（北辺）：モジュール 24p FPC（Amphenol F32Q-1A7x1-11024）。
-  ピン配置は IADIY データシート準拠。
-- J2（南辺）：ホスト 22p FPC（同 11022、Pi 5 系ピン配置。
-  pin17 = PWDN 入力、pin18 = IO1 クロック入力、pin20/21 = I2C 3.3V、
-  pin22 = +3V3、D2/D3 は NC）。
+- J1（北辺）：モジュール 24p FPC（Molex 501951-2430、垂直・V-Flip）。
+  ピン配置は IADIY データシート準拠。アクチュエータは内向き（南）。
+- J2（南辺）：ホスト 22p FPC（Molex 501951-2230、垂直・V-Flip、
+  Pi 5 系ピン配置。pin17 = PWDN 入力、pin18 = IO1 クロック入力、
+  pin20/21 = I2C 3.3V、pin22 = +3V3、D2/D3 は NC）。
+  アクチュエータは内向き（北）。
+- J1/J2 のフットプリントは Molex 公式図面 SD-501951-001 の推奨
+  ランドパターンから起こしたカスタム品（`custom.pretty`）。
+  信号パッドは千鳥配置、pin1 はアクチュエータ側の列（奇数ピン前列・
+  偶数ピン後列、図面準拠）。
 - J3（西辺）：補助ヘッダ 1×5（+3V3 / GND / TRIG 入力 / NC / PWDN 入力）。
   TRIG は 22p 側を通さずここから別入（2026-11-30 決定）。
 - 電源：ホスト +3V3 → TLV702 ×3 で AVDD 2.8V / DOVDD 1.8V / DVDD 1.5V。
@@ -32,8 +37,8 @@ SC035HGS カメラモジュール（IADIY MCM03M180M7、24p FPC）を、Pi 5 系
 
 | Ref | 部品 | 備考 |
 |---|---|---|
-| J1 | Amphenol F32Q-1A7x1-11024（24p FPC、0.5mm） | モジュール側 |
-| J2 | Amphenol F32Q-1A7x1-11022（22p FPC、0.5mm） | ホスト側 |
+| J1 | Molex 501951-2430（24p FPC、0.5mm、垂直 V-Flip） | モジュール側 |
+| J2 | Molex 501951-2230（22p FPC、0.5mm、垂直 V-Flip） | ホスト側 |
 | J3 | ピンヘッダ 2.54mm 1×5 | 補助入力 |
 | U1 | TLV70228（SOT-23-5） | AVDD 2.8V |
 | U2 | TLV70218（SOT-23-5） | DOVDD 1.8V |
@@ -59,8 +64,10 @@ SC035HGS カメラモジュール（IADIY MCM03M180M7、24p FPC）を、Pi 5 系
 - ERC エラー 0、ネット 27/27 一致。
 - **KiCad 10.0.8 の kicad-cli DRC（ゾーン再充填あり）で実害違反 0 件**
   （clearance / shorting / crossing / unconnected / dangling /
-  sliver すべて 0）。残り 34 件はシルク・コートヤードの
+  sliver すべて 0）。残り 38 件はシルク・コートヤードの
   見た目項目のみ。
+- J1/J2 は当初案の水平タイプから垂直タイプ（Molex 501951）へ変更済み
+  （2026-11-30）。
 - 実機未検証。発注・実装前に DESIGN.md の「Verify on real
   hardware / at order time」を必ず確認すること（モジュール FPC の
   接点面・pin1 向き、PWDN 極性、モジュールの NoIR 可否など）。

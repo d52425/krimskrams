@@ -3,11 +3,13 @@
 Status (2026-11-30): circuit + schematic + routing complete in
 KiCad 10 via build_design.py (generator script), board enlarged to
 35x35 mm and fully re-laid out (user decision 2026-11-30).
+J1/J2 changed to vertical connectors (Molex 501951 series,
+user request 2026-11-30) with custom footprints.
 ERC 0 errors. Board nets = 27/27 intended nets.
 DRC clean of real violations: 0 clearance / 0 shorting /
 0 tracks_crossing / 0 unconnected / 0 dangling / 0 sliver.
-Remaining 34 items are cosmetic only (silk_over_copper 15,
-silk_overlap 10, silk_edge_clearance 5, courtyards_overlap 4).
+Remaining 38 items are cosmetic only (silk_over_copper 19,
+silk_overlap 6, silk_edge_clearance 1, courtyards_overlap 12).
 Electrically fabrication-ready as a prototype; the
 verify-on-real-hardware items below are still open.
 No order without user instruction.
@@ -33,9 +35,23 @@ No order without user instruction.
 vias 0.4/0.2, M2 holes at the corners (3,3) (32,3) (3,32) (32,32).
 Connectors: J1 module FPC north edge, J2 host FPC south edge,
 J3 aux header west edge.
+J1 = Molex 501951-2430 (24 ckt), J2 = Molex 501951-2230 (22 ckt):
+Easy-On V-Flip, vertical, 0.5 mm pitch, 1-sided contacts,
+height 4.05 mm, FPC thickness 0.30 mm. Custom footprints in
+custom.pretty, land pattern measured from the official drawing
+SD-501951-001 (kept in the goal files): signal pads 0.60x1.20
+staggered in two rows 2.90 apart, fitting-nail pads 0.80x1.40.
+Pin 1 is in the front (actuator) row per the drawing
+(odd pins front, even pins back). Actuators face inward:
+J1 front faces south, J2 front faces north.
 
 ## Verify on real hardware / at order time
 - Module FPC contact side and pin-1 orientation vs J1 footprint.
+- 501951 pin-1 row convention (pin 1 = front/actuator row,
+  odd front / even back) taken from SD-501951-001; the drawing
+  alone cannot exclude a mirrored pattern view - check against
+  the real part before fabrication.
+- Host FPC contact side vs J2 front (actuator) direction.
 - PWDN polarity assumed XSHUTDN-like (active-low shutdown).
 - MIPI RDN/RDP naming taken as N<->N, P<->P per datasheet drawing.
 - Waveshare CAM IO0/IO1 functions on the host side.
