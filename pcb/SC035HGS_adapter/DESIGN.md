@@ -1,7 +1,7 @@
 # SC035HGS adapter (IADIY MCM03M180M7 -> 22p host) — design notes
 
 Status (2026-11-30): circuit + schematic + floorplan + routing drafted in
-KiCad 10 via build_design.py (generator, same style as SC035HGS_sensor).
+KiCad 10 via build_design.py (generator script).
 ERC 0 errors. Board nets = 27/27 intended nets.
 DRC NOT yet clean: ~210 items total, of which shorting ~43 /
 tracks_crossing ~47 / clearance ~39; the rest is cosmetic
@@ -16,8 +16,7 @@ Not fabrication-ready. No order without user instruction.
   pin18 IO1 clock in, pin20/21 I2C 3V3, pin22 +3V3).
 - J3: aux header 1x5 (+3V3 / GND / TRIG in / NC / PWDN in).
 - Power: host +3V3 -> 3x TLV702 (AVDD 2.8 / DOVDD 1.8 / DVDD 1.5),
-  EN sequencing DVDD -> AVDD via RC chain (R4/C1, R5/C2), same scheme
-  as the bare-sensor board.
+  EN sequencing DVDD -> AVDD via RC chain (R4/C1, R5/C2).
 - Y1 24 MHz XO; SJ1 selects XO vs host IO1 clock into module MCLK.
 - I2C level shift Q1/Q2 BSS138 (3V3 <-> DOVDD), pull-ups R2/R3.
 - TRIG: J3 pin3 only (user decision 2026-11-30, separate input),
