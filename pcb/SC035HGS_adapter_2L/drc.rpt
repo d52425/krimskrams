@@ -1,312 +1,60 @@
 ** Drc report for SC035HGS_adapter_2L.kicad_pcb **
-** Created on 2026-12-01T11:25:38 **
+** Created on 2026-12-01T14:10:11 **
 ** Report includes: Errors, Warnings **
 
-** Found 76 DRC violations **
-[shorting_items]: Items shorting two nets (nets DOVDD and MCLK)
-    Local override; error
-    @(24.1375 mm, 29.5500 mm): Pad 6 [DOVDD] of U5 on F.Cu
-    @(24.8500 mm, 29.5000 mm): Via [MCLK] on F.Cu - B.Cu
-[shorting_items]: Items shorting two nets (nets SCL_3V3 and PWDN_IN_3V3)
-    Local override; error
-    @(23.7500 mm, 27.4500 mm): Track [SCL_3V3] on B.Cu, length 3.1325 mm
-    @(23.7000 mm, 24.6000 mm): Track [PWDN_IN_3V3] on B.Cu, length 4.0697 mm
-[shorting_items]: Items shorting two nets (nets SDA_3V3 and IO1_CLK)
-    Local override; error
-    @(24.3000 mm, 26.3500 mm): Track [SDA_3V3] on B.Cu, length 1.5000 mm
-    @(24.0000 mm, 26.5500 mm): Track [IO1_CLK] on B.Cu, length 1.8828 mm
-[shorting_items]: Items shorting two nets (nets SDA_3V3 and IO1_CLK)
-    Local override; error
-    @(24.3000 mm, 27.8500 mm): Via [SDA_3V3] on F.Cu - B.Cu
-    @(24.0000 mm, 26.5500 mm): Track [IO1_CLK] on B.Cu, length 1.8828 mm
-[tracks_crossing]: Tracks crossing
-    Local override; error
-    @(13.0000 mm, 30.6000 mm): Track [PWDN_RC] on F.Cu, length 2.0000 mm
-    @(15.7000 mm, 31.9500 mm): Track [SCL_3V3] on F.Cu, length 3.5000 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0500 mm)
-    Local override; error
-    @(28.6000 mm, 30.3000 mm): Via [PWDN_RC] on F.Cu - B.Cu
-    @(28.9000 mm, 29.9000 mm): Track [IO1_CLK] on B.Cu, length 2.8500 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0915 mm)
-    Local override; error
-    @(23.2500 mm, 25.4500 mm): Pad 18 [IO1_CLK] of J2 on F.Cu
-    @(23.7000 mm, 24.6000 mm): Via [PWDN_IN_3V3] on F.Cu - B.Cu
-[shorting_items]: Items shorting two nets (nets PWDN_IN_3V3 and SCL_3V3)
-    Local override; error
-    @(21.9000 mm, 28.2500 mm): Via [PWDN_IN_3V3] on F.Cu - B.Cu
-    @(23.7500 mm, 27.4500 mm): Track [SCL_3V3] on B.Cu, length 3.1325 mm
-[tracks_crossing]: Tracks crossing
-    Local override; error
-    @(16.5000 mm, 18.9000 mm): Track [PWDN] on B.Cu, length 2.5000 mm
-    @(18.2500 mm, 18.9000 mm): Track [MD0N] on B.Cu, length 3.3320 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0305 mm)
-    Local override; error
-    @(15.2500 mm, 25.4500 mm): Pad 2 [MD0N] of J2 on F.Cu
-    @(15.7000 mm, 24.6750 mm): Via [PWDN] on F.Cu - B.Cu
-[tracks_crossing]: Tracks crossing
-    Local override; error
-    @(18.9500 mm, 21.7500 mm): Track [MD1P] on B.Cu, length 2.1593 mm
-    @(19.9000 mm, 23.4500 mm): Track [MCP] on B.Cu, length 1.9526 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0069 mm)
-    Local override; error
-    @(19.7500 mm, 21.5000 mm): Via [MD1P] on F.Cu - B.Cu
-    @(20.5000 mm, 21.3000 mm): Track [MCN] on F.Cu, length 1.3038 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0973 mm)
-    Local override; error
-    @(18.9500 mm, 21.7500 mm): Via [MD1P] on F.Cu - B.Cu
-    @(19.2000 mm, 21.2000 mm): Track [MCN] on F.Cu, length 0.9862 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0227 mm)
-    Local override; error
-    @(19.4500 mm, 23.7000 mm): Via [MD1N] on F.Cu - B.Cu
-    @(19.9000 mm, 23.4500 mm): Track [MCP] on B.Cu, length 1.9526 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0043 mm)
-    Local override; error
-    @(19.2500 mm, 25.4500 mm): Pad 10 [GND] of J2 on F.Cu
-    @(19.4500 mm, 23.7000 mm): Track [MD1N] on F.Cu, length 2.6235 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0062 mm)
-    Local override; error
-    @(15.2500 mm, 21.9000 mm): Via [MD0N] on F.Cu - B.Cu
-    @(14.7500 mm, 22.5500 mm): Pad 1 [GND] of J2 on F.Cu
-[tracks_crossing]: Tracks crossing
-    Local override; error
-    @(15.2500 mm, 20.3500 mm): Track [MD0N] on F.Cu, length 1.5500 mm
-    @(14.6000 mm, 21.3500 mm): Track [EN_DVDD] on F.Cu, length 1.0000 mm
-[shorting_items]: Items shorting two nets (nets MD0N and PWDN)
-    Local override; error
-    @(15.2500 mm, 20.3500 mm): Via [MD0N] on F.Cu - B.Cu
-    @(16.5000 mm, 18.9000 mm): Track [PWDN] on B.Cu, length 2.5000 mm
-[tracks_crossing]: Tracks crossing
-    Local override; error
-    @(19.9000 mm, 23.4500 mm): Track [MCP] on B.Cu, length 1.9526 mm
-    @(19.2500 mm, 18.2000 mm): Track [MD1N] on B.Cu, length 5.5036 mm
-[tracks_crossing]: Tracks crossing
-    Local override; error
-    @(23.2500 mm, 18.3000 mm): Track [MCP] on B.Cu, length 6.9269 mm
-    @(24.0000 mm, 24.3000 mm): Track [DOVDD] on B.Cu, length 16.9800 mm
-[shorting_items]: Items shorting two nets (nets MCP and <no net>)
-    Local override; error
-    @(20.6000 mm, 24.7000 mm): Via [MCP] on F.Cu - B.Cu
-    @(20.2500 mm, 25.4500 mm): Pad 12 [<no net>] of J2 on F.Cu
-[shorting_items]: Items shorting two nets (nets MCP and GND)
-    Local override; error
-    @(17.9500 mm, 23.3500 mm): Via [MCP] on F.Cu - B.Cu
-    @(17.7500 mm, 22.5500 mm): Pad 7 [GND] of J2 on F.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0207 mm)
-    Local override; error
-    @(17.9500 mm, 23.3500 mm): Track [MCP] on F.Cu, length 1.1314 mm
-    @(17.7500 mm, 22.5500 mm): Pad 7 [GND] of J2 on F.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0500 mm)
-    Local override; error
-    @(18.3500 mm, 21.7000 mm): Track [MCN] on F.Cu, length 3.0000 mm
-    @(18.7500 mm, 22.5500 mm): Pad 9 [MCP] of J2 on F.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0721 mm)
-    Local override; error
-    @(24.2000 mm, 15.5500 mm): Track [MCLK] on B.Cu, length 2.6542 mm
-    @(23.9000 mm, 15.1500 mm): Via [EN_DVDD] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0991 mm)
-    Local override; error
-    @(24.4000 mm, 28.9000 mm): Track [MCLK] on B.Cu, length 9.3048 mm
-    @(24.4500 mm, 20.4000 mm): Track [DOVDD] on B.Cu, length 2.8000 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0140 mm)
-    Local override; error
-    @(27.5000 mm, 32.3000 mm): Track [MCLK] on B.Cu, length 2.7731 mm
-    @(26.8600 mm, 32.9000 mm): Via [PWDN_RC] on F.Cu - B.Cu
-[shorting_items]: Items shorting two nets (nets MCLK and EN_DVDD)
-    Local override; error
-    @(24.4000 mm, 28.9000 mm): Via [MCLK] on F.Cu - B.Cu
-    @(25.9000 mm, 29.2000 mm): Track [EN_DVDD] on F.Cu, length 2.3087 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0220 mm)
-    Local override; error
-    @(23.7500 mm, 16.4500 mm): Pad 20 [GND] of J1 on F.Cu
-    @(24.0000 mm, 19.4000 mm): Track [MCLK] on F.Cu, length 3.8552 mm
-[shorting_items]: Items shorting two nets (nets IO1_CLK and MCLK)
-    Local override; error
-    @(24.0000 mm, 26.5500 mm): Track [IO1_CLK] on B.Cu, length 1.8828 mm
-    @(24.4000 mm, 28.9000 mm): Track [MCLK] on B.Cu, length 9.3048 mm
-[tracks_crossing]: Tracks crossing
-    Local override; error
-    @(22.3000 mm, 26.3500 mm): Track [IO1_CLK] on B.Cu, length 1.7117 mm
-    @(23.7000 mm, 24.6000 mm): Track [PWDN_IN_3V3] on B.Cu, length 4.0697 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0859 mm)
-    Local override; error
-    @(26.1000 mm, 29.5500 mm): Via [IO1_CLK] on F.Cu - B.Cu
-    @(27.4000 mm, 29.3000 mm): Track [EN_DVDD] on F.Cu, length 1.5033 mm
-[shorting_items]: Items shorting two nets (nets IO1_CLK and EN_DVDD)
-    Local override; error
-    @(24.7500 mm, 28.9000 mm): Via [IO1_CLK] on F.Cu - B.Cu
-    @(25.9000 mm, 29.2000 mm): Track [EN_DVDD] on F.Cu, length 2.3087 mm
-[shorting_items]: Items shorting two nets (nets IO1_CLK and MCLK)
-    Local override; error
-    @(24.7500 mm, 28.9000 mm): Via [IO1_CLK] on F.Cu - B.Cu
-    @(24.4000 mm, 28.9000 mm): Via [MCLK] on F.Cu - B.Cu
-[shorting_items]: Items shorting two nets (nets IO1_CLK and GND)
-    Local override; error
-    @(23.2500 mm, 25.4500 mm): Track [IO1_CLK] on F.Cu, length 1.3086 mm
-    @(22.2500 mm, 25.4500 mm): Pad 16 [GND] of J2 on F.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0992 mm)
-    Local override; error
-    @(24.3500 mm, 28.4000 mm): Track [IO1_CLK] on F.Cu, length 0.6403 mm
-    @(25.9000 mm, 29.2000 mm): Track [EN_DVDD] on F.Cu, length 2.3087 mm
-[tracks_crossing]: Tracks crossing
-    Local override; error
-    @(15.6000 mm, 21.3500 mm): Track [EN_DVDD] on B.Cu, length 2.8218 mm
-    @(18.2500 mm, 18.9000 mm): Track [MD0N] on B.Cu, length 3.3320 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0272 mm)
-    Local override; error
-    @(15.6000 mm, 21.3500 mm): Via [EN_DVDD] on F.Cu - B.Cu
-    @(15.7500 mm, 21.7500 mm): Via [MD0P] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0272 mm)
-    Local override; error
-    @(15.6000 mm, 21.3500 mm): Via [EN_DVDD] on F.Cu - B.Cu
-    @(15.7500 mm, 21.7500 mm): Via [MD0P] on F.Cu - B.Cu
-[shorting_items]: Items shorting two nets (nets EN_DVDD and PWDN)
-    Local override; error
-    @(14.6000 mm, 21.3500 mm): Via [EN_DVDD] on F.Cu - B.Cu
-    @(15.0000 mm, 20.9000 mm): Track [PWDN] on F.Cu, length 0.8944 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0031 mm)
-    Local override; error
-    @(14.6000 mm, 21.3500 mm): Via [EN_DVDD] on F.Cu - B.Cu
-    @(14.2000 mm, 21.3000 mm): Via [PWDN] on F.Cu - B.Cu
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0992 mm)
-    Local override; error
-    @(26.4750 mm, 28.6000 mm): Pad 1 [AVDD] of R6 on F.Cu
-    @(27.4000 mm, 29.3000 mm): Track [EN_DVDD] on F.Cu, length 1.5033 mm
-[tracks_crossing]: Tracks crossing
-    Local override; error
-    @(25.9000 mm, 29.2000 mm): Track [EN_DVDD] on F.Cu, length 2.3087 mm
-    @(25.0000 mm, 29.0000 mm): Track [IO1_CLK] on F.Cu, length 1.2298 mm
-[tracks_crossing]: Tracks crossing
-    Local override; error
-    @(28.5500 mm, 29.3000 mm): Track [EN_DVDD] on F.Cu, length 1.1500 mm
-    @(28.6000 mm, 30.3000 mm): Track [PWDN_RC] on F.Cu, length 1.7651 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0250 mm)
-    Local override; error
-    @(24.0000 mm, 24.3000 mm): Track [DOVDD] on B.Cu, length 16.9800 mm
-    @(23.7000 mm, 24.6000 mm): Via [PWDN_IN_3V3] on F.Cu - B.Cu
-[shorting_items]: Items shorting two nets (nets DOVDD and IO1_CLK)
-    Local override; error
-    @(26.9000 mm, 27.5000 mm): Track [DOVDD] on B.Cu, length 2.0500 mm
-    @(26.1000 mm, 29.5500 mm): Track [IO1_CLK] on B.Cu, length 2.8218 mm
-[clearance]: Clearance violation ( clearance 0.1000 mm; actual 0.0327 mm)
-    Local override; error
-    @(26.9000 mm, 29.5500 mm): Via [DOVDD] on F.Cu - B.Cu
-    @(27.4000 mm, 29.3000 mm): Track [EN_DVDD] on F.Cu, length 1.5033 mm
-[shorting_items]: Items shorting two nets (nets DOVDD and IO1_CLK)
-    Local override; error
-    @(26.9000 mm, 29.5500 mm): Via [DOVDD] on F.Cu - B.Cu
-    @(26.1000 mm, 29.5500 mm): Track [IO1_CLK] on B.Cu, length 2.8218 mm
-[shorting_items]: Items shorting two nets (nets DOVDD and MCLK)
-    Local override; error
-    @(24.4500 mm, 20.4000 mm): Via [DOVDD] on F.Cu - B.Cu
-    @(24.4000 mm, 28.9000 mm): Track [MCLK] on B.Cu, length 9.3048 mm
-[shorting_items]: Items shorting two nets (nets DOVDD and IO1_CLK)
-    Local override; error
-    @(26.9000 mm, 29.5500 mm): Track [DOVDD] on F.Cu, length 1.0595 mm
-    @(26.1000 mm, 29.5500 mm): Via [IO1_CLK] on F.Cu - B.Cu
-[tracks_crossing]: Tracks crossing
-    Local override; error
-    @(25.6000 mm, 29.8500 mm): Track [+3V3] on B.Cu, length 2.5000 mm
-    @(25.1500 mm, 30.4500 mm): Track [MCLK] on B.Cu, length 0.9962 mm
-[shorting_items]: Items shorting two nets (nets DOVDD and MCLK)
-    Local override; error
-    @(24.1375 mm, 29.5500 mm): Pad 6 [DOVDD] of U5 on F.Cu
-    @(24.8500 mm, 29.5000 mm): Track [MCLK] on F.Cu, length 0.7500 mm
-[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.1000 mm; actual 0.0000 mm)
-    Rule: board setup constraints hole; error
-    @(24.1375 mm, 29.5500 mm): Pad 6 [DOVDD] of U5 on F.Cu
-    @(24.8500 mm, 29.5000 mm): Via [MCLK] on F.Cu - B.Cu
-[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.1000 mm; actual 0.0581 mm)
-    Rule: board setup constraints hole; error
-    @(20.2500 mm, 25.4500 mm): Pad 12 [<no net>] of J2 on F.Cu
-    @(20.6000 mm, 24.7000 mm): Via [MCP] on F.Cu - B.Cu
+** Found 13 DRC violations **
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(29.3000 mm, 11.6000 mm): Footprint C31
-    @(30.5000 mm, 13.0000 mm): Footprint R5
+    @(35.0000 mm, 6.0000 mm): Footprint Y1
+    @(37.0000 mm, 3.0000 mm): Footprint MH2
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(29.3000 mm, 11.6000 mm): Footprint C31
-    @(28.2000 mm, 13.4000 mm): Footprint C20
+    @(31.4000 mm, 31.8000 mm): Footprint C20
+    @(33.0000 mm, 34.5000 mm): Footprint U1
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(28.2000 mm, 18.7000 mm): Footprint C22
-    @(30.4000 mm, 18.6000 mm): Footprint C33
+    @(31.4000 mm, 31.8000 mm): Footprint C20
+    @(30.2000 mm, 30.3000 mm): Footprint C30
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(34.0000 mm, 30.0000 mm): Footprint Y1
-    @(31.5000 mm, 32.3000 mm): Footprint R8
+    @(33.0000 mm, 34.5000 mm): Footprint U1
+    @(37.0000 mm, 37.0000 mm): Footprint MH4
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(27.6000 mm, 25.8000 mm): Footprint C24
-    @(20.0000 mm, 24.0000 mm): Footprint J2
+    @(28.5000 mm, 34.5000 mm): Footprint U3
+    @(26.9000 mm, 31.8000 mm): Footprint C22
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(27.6000 mm, 25.8000 mm): Footprint C24
-    @(29.5000 mm, 24.9000 mm): Footprint R4
+    @(2.2000 mm, 6.0000 mm): Footprint J3
+    @(3.0000 mm, 3.0000 mm): Footprint MH1
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(7.5000 mm, 22.0000 mm): Footprint U4
-    @(9.2000 mm, 19.4000 mm): Footprint R9
+    @(23.6000 mm, 8.8000 mm): Footprint R3
+    @(26.8000 mm, 8.8000 mm): Footprint Q2
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(28.2000 mm, 13.4000 mm): Footprint C20
-    @(20.0000 mm, 15.0000 mm): Footprint J1
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(13.0000 mm, 30.6000 mm): Track [PWDN_RC] on F.Cu, length 2.0000 mm
-    @(12.4375 mm, 31.5000 mm): Pad 3 [SCL_3V3] of Q2 on F.Cu
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(23.2500 mm, 25.4500 mm): Track [IO1_CLK] on F.Cu, length 1.3086 mm
-    @(22.2500 mm, 25.4500 mm): Pad 16 [GND] of J2 on F.Cu
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(24.8500 mm, 29.5000 mm): Track [MCLK] on F.Cu, length 0.7500 mm
-    @(24.1375 mm, 29.5500 mm): Pad 6 [DOVDD] of U5 on F.Cu
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(24.8500 mm, 29.5000 mm): Via [MCLK] on F.Cu - B.Cu
-    @(24.1375 mm, 29.5500 mm): Pad 6 [DOVDD] of U5 on F.Cu
-[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
-    Rule: board setup solder mask min width; error
-    @(20.6000 mm, 24.7000 mm): Via [MCP] on F.Cu - B.Cu
-    @(20.2500 mm, 25.4500 mm): Pad 12 [<no net>] of J2 on F.Cu
-[hole_to_hole]: Drilled hole too close to other hole (board setup constraints min 0.1500 mm; actual 0.0693 mm)
-    Rule: board setup constraints; warning
-    @(24.7500 mm, 28.9000 mm): Via [IO1_CLK] on F.Cu - B.Cu
-    @(25.0000 mm, 29.0000 mm): Via [IO1_CLK] on F.Cu - B.Cu
+    @(22.5000 mm, 31.8000 mm): Footprint C24
+    @(24.0000 mm, 34.5000 mm): Footprint U2
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(35.2000 mm, 11.0000 mm): Footprint R8
+    @(37.8000 mm, 11.0000 mm): Footprint C40
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(12.2600 mm, 29.0600 mm): Segment of Q1 on F.Silkscreen
-    @(8.5000 mm, 29.3000 mm): PCB text 'SJ2 HOST/RC' on F.Silkscreen
+    @(14.8000 mm, 13.9000 mm): PCB text 'SJ2 HOST/RC' on F.Silkscreen
+    @(12.6000 mm, 13.4000 mm): PCB text 'J1 MODULE' on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(12.2600 mm, 28.0600 mm): Segment of Q1 on F.Silkscreen
-    @(8.5000 mm, 29.3000 mm): PCB text 'SJ2 HOST/RC' on F.Silkscreen
-[silk_overlap]: Silkscreen clearance
-    Rule: board setup constraints silk; warning
-    @(33.0000 mm, 23.4000 mm): Reference field of U2
-    @(33.3594 mm, 23.4900 mm): Segment of C2 on F.Silkscreen
+    @(26.6000 mm, 14.9000 mm): PCB text 'SJ1 XO/HOST' on F.Silkscreen
+    @(27.4000 mm, 14.6500 mm): Segment of J1 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(13.0000 mm, 27.3000 mm): PCB text 'J2 HOST' on F.Silkscreen
-    @(12.4375 mm, 27.5000 mm): Pad 3 [SDA_3V3] of Q1 on F.Cu
+    @(26.6000 mm, 14.9000 mm): PCB text 'SJ1 XO/HOST' on F.Silkscreen
+    @(26.7500 mm, 15.1500 mm): Pad SH [<no net>] of J1 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(8.5000 mm, 29.3000 mm): PCB text 'SJ2 HOST/RC' on F.Silkscreen
-    @(14.1000 mm, 30.0300 mm): Pad 3 [PWDN_RC] of SJ2 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(24.0000 mm, 33.9000 mm): PCB text 'SJ1 XO/HOST' on F.Silkscreen
-    @(31.5000 mm, 33.1250 mm): Pad 2 [XO_OE] of R8 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(33.0000 mm, 23.4000 mm): Reference field of U2
-    @(32.7250 mm, 24.0000 mm): Pad 1 [EN_AVDD] of C2 on F.Cu
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(33.0000 mm, 23.4000 mm): Reference field of U2
-    @(34.2750 mm, 24.0000 mm): Pad 2 [GND] of C2 on F.Cu
+    @(2.2000 mm, 3.6200 mm): Reference field of J3
+    @(3.0000 mm, 3.0000 mm): NPTH pad of MH1
 
 ** Found 0 unconnected pads **
 
