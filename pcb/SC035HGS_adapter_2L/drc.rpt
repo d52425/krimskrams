@@ -1,44 +1,44 @@
 ** Drc report for SC035HGS_adapter_2L.kicad_pcb **
-** Created on 2026-12-01T14:56:03 **
+** Created on 2026-12-01T15:17:49 **
 ** Report includes: Errors, Warnings **
 
 ** Found 20 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(22.5000 mm, 31.8000 mm): Footprint C24
+    @(24.0000 mm, 34.5000 mm): Footprint U2
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
     @(26.9000 mm, 31.8000 mm): Footprint C22
     @(28.5000 mm, 34.5000 mm): Footprint U3
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(35.2000 mm, 11.0000 mm): Footprint R8
-    @(37.8000 mm, 11.0000 mm): Footprint C40
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
-    @(31.4000 mm, 31.8000 mm): Footprint C20
-    @(33.0000 mm, 34.5000 mm): Footprint U1
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
-    @(31.4000 mm, 31.8000 mm): Footprint C20
-    @(30.2000 mm, 30.3000 mm): Footprint C30
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
     @(37.0000 mm, 3.0000 mm): Footprint MH2
     @(34.2000 mm, 6.8000 mm): Footprint Y1
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(26.8000 mm, 8.8000 mm): Footprint Q2
-    @(23.6000 mm, 8.8000 mm): Footprint R3
+    @(31.9000 mm, 17.9000 mm): Footprint R2
+    @(34.5000 mm, 16.0000 mm): Footprint Q1
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
+    @(30.2000 mm, 30.3000 mm): Footprint C30
+    @(31.4000 mm, 31.8000 mm): Footprint C20
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(31.4000 mm, 31.8000 mm): Footprint C20
     @(33.0000 mm, 34.5000 mm): Footprint U1
-    @(37.0000 mm, 37.0000 mm): Footprint MH4
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(35.2000 mm, 11.0000 mm): Footprint R8
+    @(37.8000 mm, 11.0000 mm): Footprint C40
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
     @(2.2000 mm, 6.6000 mm): Footprint J3
     @(3.0000 mm, 3.0000 mm): Footprint MH1
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(22.5000 mm, 31.8000 mm): Footprint C24
-    @(24.0000 mm, 34.5000 mm): Footprint U2
+    @(37.0000 mm, 37.0000 mm): Footprint MH4
+    @(33.0000 mm, 34.5000 mm): Footprint U1
 [silk_edge_clearance]: Silkscreen clipped by board edge
     Rule: board setup constraints silk; warning
     @(40.0000 mm, 0.0000 mm): Segment on Edge.Cuts
@@ -61,12 +61,12 @@
     @(17.5000 mm, 11.3000 mm): Pad 2 [PWDN] of SJ2 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(2.2000 mm, 4.2200 mm): Reference field of J3
-    @(3.0000 mm, 3.0000 mm): NPTH pad of MH1
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
     @(19.8000 mm, 13.4000 mm): PCB text 'SJ2 HOST/RC' on F.Silkscreen
     @(27.7300 mm, 12.8000 mm): Pad 1 [XO_OUT] of SJ1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2.2000 mm, 4.2200 mm): Reference field of J3
+    @(3.0000 mm, 3.0000 mm): NPTH pad of MH1
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(31.8000 mm, 11.2000 mm): PCB text 'SJ1 XO/HOST' on F.Silkscreen

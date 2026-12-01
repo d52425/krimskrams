@@ -1,4 +1,4 @@
-ERC report (2026-12-01T14:55:28, Encoding UTF8)
+ERC report (2026-12-01T15:17:21, Encoding UTF8)
 Report includes: Errors, Warnings
 
 ***** Sheet /
@@ -148,10 +148,10 @@ Report includes: Errors, Warnings
     @(170.24 mm, 38.81 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(190.00 mm, 79.46 mm): Horizontal Wire, length 6.35 mm
+    @(190.00 mm, 79.46 mm): Symbol SJ1 Pin 1 [A, Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(190.00 mm, 79.46 mm): Symbol SJ1 Pin 1 [A, Passive, Line]
+    @(190.00 mm, 79.46 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(190.00 mm, 82.00 mm): Horizontal Wire, length 6.35 mm
@@ -160,10 +160,10 @@ Report includes: Errors, Warnings
     @(190.00 mm, 84.54 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(190.00 mm, 105.46 mm): Symbol SJ2 Pin 1 [A, Passive, Line]
+    @(190.00 mm, 105.46 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(190.00 mm, 105.46 mm): Horizontal Wire, length 6.35 mm
+    @(190.00 mm, 105.46 mm): Symbol SJ2 Pin 1 [A, Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(190.00 mm, 108.00 mm): Horizontal Wire, length 6.35 mm
@@ -178,19 +178,19 @@ Report includes: Errors, Warnings
     @(197.62 mm, 108.00 mm): Symbol SJ2 [SJ3]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(215.00 mm, 35.00 mm): Symbol Y1 Pin 1 [OE, Passive, Line]
+    @(215.00 mm, 35.00 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(215.00 mm, 35.00 mm): Horizontal Wire, length 6.35 mm
+    @(215.00 mm, 35.00 mm): Symbol Y1 Pin 1 [OE, Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(215.00 mm, 37.54 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(215.00 mm, 95.00 mm): Symbol U5 Pin 1 [VCCA, Passive, Line]
+    @(215.00 mm, 95.00 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(215.00 mm, 95.00 mm): Horizontal Wire, length 6.35 mm
+    @(215.00 mm, 95.00 mm): Symbol U5 Pin 1 [VCCA, Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(215.00 mm, 97.54 mm): Horizontal Wire, length 6.35 mm
@@ -199,10 +199,10 @@ Report includes: Errors, Warnings
     @(215.00 mm, 100.08 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(215.00 mm, 125.00 mm): Horizontal Wire, length 6.35 mm
+    @(215.00 mm, 125.00 mm): Symbol U4 Pin 1 [VCCA, Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(215.00 mm, 125.00 mm): Symbol U4 Pin 1 [VCCA, Passive, Line]
+    @(215.00 mm, 125.00 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(215.00 mm, 127.54 mm): Horizontal Wire, length 6.35 mm
@@ -259,10 +259,10 @@ Report includes: Errors, Warnings
     @(235.00 mm, 75.16 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(235.00 mm, 190.00 mm): Symbol J2 Pin 1 [P1, Passive, Line]
+    @(235.00 mm, 190.00 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(235.00 mm, 190.00 mm): Horizontal Wire, length 6.35 mm
+    @(235.00 mm, 190.00 mm): Symbol J2 Pin 1 [P1, Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(235.00 mm, 192.54 mm): Horizontal Wire, length 6.35 mm
@@ -322,34 +322,34 @@ Report includes: Errors, Warnings
     @(252.78 mm, 215.40 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(268.00 mm, 30.00 mm): Symbol R2 Pin 1 [1, Passive, Line]
-[endpoint_off_grid]: Symbol pin or wire end off connection grid
-    ; warning
     @(268.00 mm, 30.00 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(268.00 mm, 43.00 mm): Horizontal Wire, length 6.35 mm
+    @(268.00 mm, 30.00 mm): Symbol R2 Pin 1 [1, Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(268.00 mm, 43.00 mm): Symbol R3 Pin 1 [1, Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(268.00 mm, 56.00 mm): Horizontal Wire, length 6.35 mm
+    @(268.00 mm, 43.00 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(268.00 mm, 56.00 mm): Symbol R4 Pin 1 [1, Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(268.00 mm, 69.00 mm): Horizontal Wire, length 6.35 mm
+    @(268.00 mm, 56.00 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(268.00 mm, 69.00 mm): Symbol R5 Pin 1 [1, Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(268.00 mm, 82.00 mm): Horizontal Wire, length 6.35 mm
+    @(268.00 mm, 69.00 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(268.00 mm, 82.00 mm): Symbol R6 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(268.00 mm, 82.00 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(268.00 mm, 95.00 mm): Symbol R7 Pin 1 [1, Passive, Line]
@@ -370,10 +370,10 @@ Report includes: Errors, Warnings
     @(268.00 mm, 121.00 mm): Symbol R9 Pin 1 [1, Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(268.00 mm, 134.00 mm): Symbol C1 Pin 1 [1, Passive, Line]
+    @(268.00 mm, 134.00 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(268.00 mm, 134.00 mm): Horizontal Wire, length 6.35 mm
+    @(268.00 mm, 134.00 mm): Symbol C1 Pin 1 [1, Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(268.00 mm, 147.00 mm): Horizontal Wire, length 6.35 mm
@@ -388,10 +388,10 @@ Report includes: Errors, Warnings
     @(268.00 mm, 160.00 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(268.00 mm, 173.00 mm): Horizontal Wire, length 6.35 mm
+    @(268.00 mm, 173.00 mm): Symbol C20 Pin 1 [1, Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(268.00 mm, 173.00 mm): Symbol C20 Pin 1 [1, Passive, Line]
+    @(268.00 mm, 173.00 mm): Horizontal Wire, length 6.35 mm
 [lib_symbol_issues]: The current configuration does not include the symbol library 'Local'
     ; warning
     @(273.08 mm, 30.00 mm): Symbol R2 [RC2]
@@ -484,10 +484,10 @@ Report includes: Errors, Warnings
     @(306.00 mm, 56.00 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(306.00 mm, 69.00 mm): Horizontal Wire, length 6.35 mm
+    @(306.00 mm, 69.00 mm): Symbol C30 Pin 1 [1, Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(306.00 mm, 69.00 mm): Symbol C30 Pin 1 [1, Passive, Line]
+    @(306.00 mm, 69.00 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(306.00 mm, 82.00 mm): Symbol C31 Pin 1 [1, Passive, Line]
@@ -496,10 +496,10 @@ Report includes: Errors, Warnings
     @(306.00 mm, 82.00 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(306.00 mm, 95.00 mm): Horizontal Wire, length 6.35 mm
+    @(306.00 mm, 95.00 mm): Symbol C32 Pin 1 [1, Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(306.00 mm, 95.00 mm): Symbol C32 Pin 1 [1, Passive, Line]
+    @(306.00 mm, 95.00 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(306.00 mm, 108.00 mm): Horizontal Wire, length 6.35 mm
@@ -508,16 +508,16 @@ Report includes: Errors, Warnings
     @(306.00 mm, 108.00 mm): Symbol C33 Pin 1 [1, Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(306.00 mm, 121.00 mm): Symbol C40 Pin 1 [1, Passive, Line]
-[endpoint_off_grid]: Symbol pin or wire end off connection grid
-    ; warning
     @(306.00 mm, 121.00 mm): Horizontal Wire, length 6.35 mm
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(306.00 mm, 134.00 mm): Horizontal Wire, length 6.35 mm
+    @(306.00 mm, 121.00 mm): Symbol C40 Pin 1 [1, Passive, Line]
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
     @(306.00 mm, 134.00 mm): Symbol C41 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(306.00 mm, 134.00 mm): Horizontal Wire, length 6.35 mm
 [lib_symbol_issues]: The current configuration does not include the symbol library 'Local'
     ; warning
     @(311.08 mm, 30.00 mm): Symbol C22 [RC2]
