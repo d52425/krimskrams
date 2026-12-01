@@ -1,12 +1,16 @@
 ** Drc report for SC035HGS_adapter_2L.kicad_pcb **
-** Created on 2026-12-01T14:10:11 **
+** Created on 2026-12-01T14:56:03 **
 ** Report includes: Errors, Warnings **
 
-** Found 13 DRC violations **
+** Found 20 DRC violations **
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(35.0000 mm, 6.0000 mm): Footprint Y1
-    @(37.0000 mm, 3.0000 mm): Footprint MH2
+    @(26.9000 mm, 31.8000 mm): Footprint C22
+    @(28.5000 mm, 34.5000 mm): Footprint U3
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(35.2000 mm, 11.0000 mm): Footprint R8
+    @(37.8000 mm, 11.0000 mm): Footprint C40
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
     @(31.4000 mm, 31.8000 mm): Footprint C20
@@ -17,44 +21,68 @@
     @(30.2000 mm, 30.3000 mm): Footprint C30
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
+    @(37.0000 mm, 3.0000 mm): Footprint MH2
+    @(34.2000 mm, 6.8000 mm): Footprint Y1
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(26.8000 mm, 8.8000 mm): Footprint Q2
+    @(23.6000 mm, 8.8000 mm): Footprint R3
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
     @(33.0000 mm, 34.5000 mm): Footprint U1
     @(37.0000 mm, 37.0000 mm): Footprint MH4
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
-    @(28.5000 mm, 34.5000 mm): Footprint U3
-    @(26.9000 mm, 31.8000 mm): Footprint C22
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
-    @(2.2000 mm, 6.0000 mm): Footprint J3
+    @(2.2000 mm, 6.6000 mm): Footprint J3
     @(3.0000 mm, 3.0000 mm): Footprint MH1
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
-    @(23.6000 mm, 8.8000 mm): Footprint R3
-    @(26.8000 mm, 8.8000 mm): Footprint Q2
 [courtyards_overlap]: Courtyards overlap
     Rule: board setup constraints courtyard; error
     @(22.5000 mm, 31.8000 mm): Footprint C24
     @(24.0000 mm, 34.5000 mm): Footprint U2
-[courtyards_overlap]: Courtyards overlap
-    Rule: board setup constraints courtyard; error
-    @(35.2000 mm, 11.0000 mm): Footprint R8
-    @(37.8000 mm, 11.0000 mm): Footprint C40
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(40.0000 mm, 0.0000 mm): Segment on Edge.Cuts
+    @(31.8000 mm, 11.2000 mm): PCB text 'SJ1 XO/HOST' on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(14.8000 mm, 13.9000 mm): PCB text 'SJ2 HOST/RC' on F.Silkscreen
-    @(12.6000 mm, 13.4000 mm): PCB text 'J1 MODULE' on F.Silkscreen
+    @(31.8000 mm, 11.2000 mm): PCB text 'SJ1 XO/HOST' on F.Silkscreen
+    @(34.9627 mm, 11.5225 mm): Segment of R8 on F.Silkscreen
 [silk_overlap]: Silkscreen clearance
     Rule: board setup constraints silk; warning
-    @(26.6000 mm, 14.9000 mm): PCB text 'SJ1 XO/HOST' on F.Silkscreen
-    @(27.4000 mm, 14.6500 mm): Segment of J1 on F.Silkscreen
+    @(31.8000 mm, 11.2000 mm): PCB text 'SJ1 XO/HOST' on F.Silkscreen
+    @(37.6594 mm, 11.5100 mm): Segment of C40 on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(26.6000 mm, 14.9000 mm): PCB text 'SJ1 XO/HOST' on F.Silkscreen
-    @(26.7500 mm, 15.1500 mm): Pad SH [<no net>] of J1 on F.Cu
+    @(12.6000 mm, 10.6000 mm): PCB text 'J2 HOST' on F.Silkscreen
+    @(16.2300 mm, 11.3000 mm): Pad 1 [PWDN_T45] of SJ2 on F.Cu
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(2.2000 mm, 3.6200 mm): Reference field of J3
+    @(12.6000 mm, 10.6000 mm): PCB text 'J2 HOST' on F.Silkscreen
+    @(17.5000 mm, 11.3000 mm): Pad 2 [PWDN] of SJ2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(2.2000 mm, 4.2200 mm): Reference field of J3
     @(3.0000 mm, 3.0000 mm): NPTH pad of MH1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(19.8000 mm, 13.4000 mm): PCB text 'SJ2 HOST/RC' on F.Silkscreen
+    @(27.7300 mm, 12.8000 mm): Pad 1 [XO_OUT] of SJ1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(31.8000 mm, 11.2000 mm): PCB text 'SJ1 XO/HOST' on F.Silkscreen
+    @(34.3750 mm, 11.0000 mm): Pad 1 [+3V3] of R8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(31.8000 mm, 11.2000 mm): PCB text 'SJ1 XO/HOST' on F.Silkscreen
+    @(36.0250 mm, 11.0000 mm): Pad 2 [XO_OE] of R8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(31.8000 mm, 11.2000 mm): PCB text 'SJ1 XO/HOST' on F.Silkscreen
+    @(37.0250 mm, 11.0000 mm): Pad 1 [+3V3] of C40 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(31.8000 mm, 11.2000 mm): PCB text 'SJ1 XO/HOST' on F.Silkscreen
+    @(38.5750 mm, 11.0000 mm): Pad 2 [GND] of C40 on F.Cu
 
 ** Found 0 unconnected pads **
 
