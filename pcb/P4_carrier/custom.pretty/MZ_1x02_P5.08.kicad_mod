@@ -6,7 +6,7 @@
 	(property "Reference" "J4"
 		(at -7 -2.5 0)
 		(layer "F.SilkS")
-		(uuid "7a2b8fc9-5466-4d9f-bd23-d41226e2dc1b")
+		(uuid "6a2d01cd-a641-481a-b397-c89b974f5f8f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17,7 +17,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "69b5b2a5-e2e1-4682-947a-a9defb011977")
+		(uuid "e28f9180-c5e9-4ae8-9bae-618e874165db")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28,7 +28,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "65b0a202-c6dd-48b5-9be2-c0b545e25dde")
+		(uuid "94b4954e-0091-43b8-a344-51b01389345d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -39,7 +39,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8bfbd7b9-2107-4601-ba2b-de8db58d547f")
+		(uuid "d8286a42-06b5-4ff6-9dd4-2789ef210f42")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -55,7 +55,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "d5760e41-a5e6-4747-9665-af210225215d")
+		(uuid "88ac4f3d-14ce-4937-ae55-e937e46107b5")
 	)
 	(fp_line
 		(start -1.8 1.8)
@@ -65,7 +65,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "c384afb6-0d70-4772-a5f1-5ec85b967598")
+		(uuid "7d9175c2-ee55-4085-a68b-6a0fd3221b3e")
 	)
 	(fp_line
 		(start 1.8 -6.88)
@@ -75,7 +75,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "a3abd801-77d2-4741-8527-7621656ae5c0")
+		(uuid "f4cddcae-7fb3-4188-b9e4-3d7ed302759f")
 	)
 	(fp_line
 		(start 1.8 1.8)
@@ -85,7 +85,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "74374a42-75d4-4275-8994-f188d856dfa0")
+		(uuid "3808fd70-0c8a-4383-a389-805469542a27")
 	)
 	(pad "1" thru_hole circle
 		(at 0 0)
@@ -93,7 +93,7 @@
 		(drill 1.5)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "56206302-6671-4977-b6e2-6bdd923d0cc9")
+		(uuid "7ab02be5-07db-4fa9-a00a-f02ef4a39c8e")
 	)
 	(pad "2" thru_hole circle
 		(at 0 -5.08)
@@ -101,7 +101,7 @@
 		(drill 1.5)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "85b27f5e-531b-4e87-91e2-14517ecaa02f")
+		(uuid "e96cd0ea-1a2c-41cd-80a4-aeed3de0010c")
 	)
 	(embedded_fonts no)
 )

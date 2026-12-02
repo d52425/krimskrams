@@ -356,6 +356,9 @@ PARTS = {
     "R3": ("Device", "R", "1k", "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"),
     "D1": ("Device", "LED", "12V PILOT", "LED_THT:LED_D3.0mm"),
     "J2": ("Connector_Generic", "Conn_01x02", "RING OUT TB111", "custom:TB111_1x02_P5.08"),
+    "J5": ("Connector_Generic", "Conn_01x02", "STROB IN XH", "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"),
+    "R4": ("Device", "R", "10k", "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"),
+    "R5": ("Device", "R", "470", "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"),
     "TP1": ("Connector_Generic", "Conn_01x01", "TP +5V", "custom:TestPoint_D2.0mm"),
     "TP2": ("Connector_Generic", "Conn_01x01", "TP +12V", "custom:TestPoint_D2.0mm"),
 }
@@ -414,6 +417,9 @@ PLAN = {
     "R3": ("1", (146, 66), 0),
     "D1": (LED_A, (160, 66), 0),
     "J2": ("1", (186, 98), 0),
+    "J5": ("1", (120, 109.08), 0),
+    "R5": ("1", (140, 98), 0),
+    "R4": ("1", (140, 121), 0),
 }
 POS = {}
 PINPOS = {}
@@ -452,7 +458,7 @@ _OUT = {0: (-1, 0), 180: (1, 0), 90: (0, 1), 270: (0, -1)}
 STUBS = {
     "J8": {"3": "GND", "8": "GND", "13": "GND", "18": "GND",
            "23": "GND", "28": "GND", "33": "GND", "38": "GND",
-           "39": "VSYS", "40": "VBUS", "10": "STROBE"},
+           "39": "VSYS", "40": "VBUS"},
     "SJ1": {"1": "VBUS", "2": "+5V_IN", "3": "VSYS"},
     "F1": {"1": "+5V_IN", "2": "+5V"},
     "C3": {"1": "+5V", "2": "GND"},
@@ -461,8 +467,11 @@ STUBS = {
     "C1": {"1": "+12V", "2": "GND"},
     "C2": {"1": "+12V", "2": "GND"},
     "Q1": {"3": "DRAIN", "2": "GND"},
-    "R1": {"1": "STROBE"},
+    "R1": {"2": "DRV"},
     "R2": {"2": "GND"},
+    "J5": {"1": "STB_C", "2": "STB_E"},
+    "R5": {"1": "STB_C", "2": "+12V"},
+    "R4": {"1": "STB_E", "2": "DRV"},
     "R3": {"1": "+12V"},
     "D1": {LED_K: "GND"},
     "J2": {"1": "+12V", "2": "DRAIN"},
@@ -477,9 +486,9 @@ for ref, tab in STUBS.items():
                        round(p[1] + dy * 6.35, 2)), text)
 
 
-wire(PP("Q1", "1"), PP("R1", "2"))
-wire(PP("R1", "2"), PP("R2", "1"))
-junctions.append(PP("R1", "2"))
+wire(PP("Q1", "1"), PP("R1", "1"))
+wire(PP("R1", "1"), PP("R2", "1"))
+junctions.append(PP("R1", "1"))
 wire(PP("R3", "2"), PP("D1", LED_A))
 
 
@@ -513,14 +522,14 @@ sch.append('(kicad_sch (version 20230121) (generator eeschema)')
 sch.append('  (uuid %s)' % sheet_uuid)
 sch.append('  (paper "A3")')
 sch.append('  (title_block (title "ESP32-P4 (32088) carrier - 5V select, '
-           'polyfuse, AE-LMR62421 boost, IR ring strobe") '
-           '(date "2026-11-27") (rev "A"))')
+           'polyfuse, AE-LMR62421 boost, camera-STROB ring drive") '
+           '(date "2026-12-02") (rev "B"))')
 sch.append('  (lib_symbols')
 for b in lib_blocks:
     sch.append('    ' + b.replace('\n', '\n    '))
 sch.append('  )')
 for ref in ("J8", "SJ1", "F1", "C3", "J3", "J4", "C1", "C2", "Q1",
-            "R1", "R2", "R3", "D1", "J2", "TP1", "TP2"):
+            "R1", "R2", "R3", "D1", "J2", "TP1", "TP2", "J5", "R4", "R5"):
     lib, sym = PARTS[ref][0], PARTS[ref][1]
     pos, r = POS[ref]
     sch.append('  (symbol (lib_id "%s:%s") (at %.2f %.2f %d) (unit 1) '
@@ -568,8 +577,8 @@ MM = pcbnew.FromMM
 
 board = pcbnew.BOARD()
 nets = {}
-for name in ("VBUS", "VSYS", "+5V_IN", "+5V", "+12V", "GND", "STROBE",
-             "DRAIN", "GATE", "LED_A"):
+for name in ("VBUS", "VSYS", "+5V_IN", "+5V", "+12V", "GND", "STB_C",
+             "STB_E", "DRV", "DRAIN", "GATE", "LED_A"):
     ni = pcbnew.NETINFO_ITEM(board, name)
     board.Add(ni)
     nets[name] = ni.GetNetCode()
@@ -737,8 +746,7 @@ def _fp_rect(fp, layer, x1, y1, x2, y2, width=0.12):
 J8_POS = (22.26, 30.61)
 j8 = _new_fp("HDR_2x20_P4", "J8", VAL_OF["J8"], J8_POS)
 J8_NETS = {3: "GND", 8: "GND", 13: "GND", 18: "GND", 23: "GND",
-           28: "GND", 33: "GND", 38: "GND", 39: "VSYS", 40: "VBUS",
-           10: "STROBE"}
+           28: "GND", 33: "GND", 38: "GND", 39: "VSYS", 40: "VBUS"}
 for k in range(1, 21):
     _pth(j8, k, (k - 1) * 2.54, 0, J8_NETS.get(k), rect=(k == 1))
 for k in range(21, 41):
@@ -862,8 +870,20 @@ q1 = add_fp("Package_TO_SOT_SMD", "SOT-23",
 q1.Reference().SetPosition(pcbnew.VECTOR2I(MM(65.5), MM(3.3)))
 r1 = add_fp("Resistor_THT", "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
             "R1", VAL_OF["R1"], (61.5, 9.5), 270,
-            {"1": "GATE", "2": "STROBE"})
+            {"1": "GATE", "2": "DRV"})
 r1.Reference().SetPosition(pcbnew.VECTOR2I(MM(64.4), MM(13.5)))
+j5 = add_fp("Connector_JST", "JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical",
+            "J5", VAL_OF["J5"], (36, 8), 0,
+            {"1": "STB_C", "2": "STB_E"})
+j5.Reference().SetPosition(pcbnew.VECTOR2I(MM(33.0), MM(13.6)))
+r5 = add_fp("Resistor_THT", "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+            "R5", VAL_OF["R5"], (58, -2), 0,
+            {"1": "STB_C", "2": "+12V"})
+r5.Reference().SetPosition(pcbnew.VECTOR2I(MM(61.8), MM(-4.1)))
+r4 = add_fp("Resistor_THT", "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+            "R4", VAL_OF["R4"], (38.5, 17), 270,
+            {"1": "STB_E", "2": "DRV"})
+r4.Reference().SetPosition(pcbnew.VECTOR2I(MM(35.5), MM(21)))
 r2 = add_fp("Resistor_THT", "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
             "R2", VAL_OF["R2"], (58.2, 9.5), 270,
             {"1": "GATE", "2": "GND"})
@@ -981,11 +1001,18 @@ track(pad_pos(q1, "2"), (63.06, 10.5), 0.6, "GND")
 via((63.06, 10.5), "GND")
 
 
-track(pad_pos(r1, "2"), (61.5, 21), 0.4, "STROBE")
-track((61.5, 21), (59.8, 21), 0.4, "STROBE")
-track((59.8, 21), (59.8, 27.3), 0.4, "STROBE")
-track((59.8, 27.3), (45.12, 27.3), 0.4, "STROBE")
-track((45.12, 27.3), pad_pos(j8, "10"), 0.4, "STROBE")
+track(pad_pos(r1, "2"), (61.5, 21), 0.4, "DRV")
+track((61.5, 21), (59.8, 21), 0.4, "DRV")
+via((59.8, 21), "DRV")
+track((59.8, 21), (38.5, 21), 0.4, "DRV", pcbnew.B_Cu)
+via((38.5, 21), "DRV")
+track((38.5, 21), pad_pos(r4, "2"), 0.4, "DRV")
+
+track(pad_pos(j5, "1"), (36, -2), 0.4, "STB_C")
+track((36, -2), pad_pos(r5, "1"), 0.4, "STB_C")
+track(pad_pos(r5, "2"), (65.62, 0), 1.0, "+12V", pcbnew.B_Cu)
+
+track(pad_pos(j5, "2"), pad_pos(r4, "1"), 0.4, "STB_E", pcbnew.B_Cu)
 
 for p in [(2.5, 27), (74, 27), (36, -3), (68, -3.5)]:
     via(p, "GND")
@@ -1062,6 +1089,7 @@ silk("VSYS", (62.8, 54), 0.8)
 silk("R+", (68.6, 12), 0.8)
 silk("R-", (68.6, 6.92), 0.8)
 silk("MAX 18V", (44, -0.8), 0.9)
+silk("STROB IN", (32.9, 3.8), 0.8)
 
 
 
@@ -1096,7 +1124,7 @@ open(os.path.join(HERE, PROJ + ".kicad_pro"), "w").write(json.dumps(pro, indent=
 
 sym_libs = ["Device", "Connector_Generic", "Connector"]
 fp_libs = ["Capacitor_THT", "Package_TO_SOT_SMD", "Resistor_THT",
-           "LED_THT", "MountingHole"]
+           "LED_THT", "MountingHole", "Connector_JST"]
 with open(os.path.join(HERE, "sym-lib-table"), "w") as f:
     f.write("(sym_lib_table\n  (version 7)\n")
     for n in sym_libs:
@@ -1115,10 +1143,12 @@ with open(os.path.join(HERE, "netlist.txt"), "w") as f:
     f.write("VSYS  : J8.39 SJ1.3\n")
     f.write("+5V_IN: SJ1.2 F1.1 (SJ1 bridge selects VBUS or VSYS)\n")
     f.write("+5V   : F1.2 C3.1 J3.1 TP1.1\n")
-    f.write("+12V  : J4.1 C1.1 C2.1 TP2.1 J2.1 R3.1\n")
+    f.write("+12V  : J4.1 C1.1 C2.1 TP2.1 J2.1 R3.1 R5.2\n")
     f.write("GND   : J8.3/8/13/18/23/28/33/38 C3.2 J3.2 J4.2 C1.2 C2.2 Q1.2(S) R2.2 D1.K\n")
     f.write("DRAIN : J2.2 Q1.3(D)\n")
     f.write("GATE  : Q1.1(G) R1.1 R2.1\n")
-    f.write("STROBE: J8.10 R1.2\n")
+    f.write("STB_C : J5.1 R5.1 (camera STROB+, photocoupler collector)\n")
+    f.write("STB_E : J5.2 R4.1 (camera STROB-, photocoupler emitter)\n")
+    f.write("DRV   : R4.2 R1.2\n")
     f.write("LED_A : R3.2 D1.A\n")
 print("project written")

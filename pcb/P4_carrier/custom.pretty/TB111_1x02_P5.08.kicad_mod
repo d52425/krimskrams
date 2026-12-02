@@ -6,7 +6,7 @@
 	(property "Reference" "J2"
 		(at -5.5 -8.8 0)
 		(layer "F.SilkS")
-		(uuid "c8f14a55-6f1e-4098-b3cf-7b9f8f62c1a7")
+		(uuid "47b56208-0a67-4940-b4b5-a611a2e3e3ca")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17,7 +17,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "cec7440f-989c-49f3-9d9b-ecda1147336d")
+		(uuid "34798d6c-75a5-4c50-a0e2-105169a3e562")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28,7 +28,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8d1468cc-a702-492c-aede-cdaf7e79f7ac")
+		(uuid "daf02be7-9f56-4c64-a19d-5b848451b3ca")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -39,7 +39,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6d20698e-4463-40e2-8bbe-6d6b8f4d8415")
+		(uuid "a0c71a07-9ea6-4838-8f30-6300348774a4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -55,7 +55,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "7c0f4de9-0f31-4724-8703-68f88cdd954d")
+		(uuid "05209a85-ee13-4863-9e5a-113e78afac6a")
 	)
 	(fp_line
 		(start -7.5 2.6)
@@ -65,7 +65,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "62caf6cc-2760-48e9-89a3-179d373ef902")
+		(uuid "11faf8c0-0c98-4cdb-bd3f-8badd087244b")
 	)
 	(fp_line
 		(start 3.5 -7.68)
@@ -75,7 +75,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "f0ccd8f4-84ec-4451-8dcf-e6be7c321c7a")
+		(uuid "0a3f5220-1cab-4a4f-9d52-10369522803d")
 	)
 	(fp_line
 		(start 3.5 2.6)
@@ -85,7 +85,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "d8553831-f37e-4b76-9e8f-2adc7ae6354a")
+		(uuid "8d11b5a2-5aff-4a02-b469-5118b5b9f39a")
 	)
 	(pad "1" thru_hole circle
 		(at 0 0)
@@ -93,7 +93,7 @@
 		(drill 1.4)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "fd4d0021-190a-4219-99f4-f0a26ca8e3aa")
+		(uuid "b8163324-b0d4-446a-b800-ef4c7ed6c20a")
 	)
 	(pad "2" thru_hole circle
 		(at 0 -5.08)
@@ -101,7 +101,7 @@
 		(drill 1.4)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "0f6c293c-ab1e-4893-93f2-ba3feda6b7f4")
+		(uuid "f80592ed-941a-439a-a096-5813a69f949d")
 	)
 	(embedded_fonts no)
 )

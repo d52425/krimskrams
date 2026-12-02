@@ -3,9 +3,11 @@ VBUS  : J8.40 SJ1.1
 VSYS  : J8.39 SJ1.3
 +5V_IN: SJ1.2 F1.1 (SJ1 bridge selects VBUS or VSYS)
 +5V   : F1.2 C3.1 J3.1 TP1.1
-+12V  : J4.1 C1.1 C2.1 TP2.1 J2.1 R3.1
++12V  : J4.1 C1.1 C2.1 TP2.1 J2.1 R3.1 R5.2
 GND   : J8.3/8/13/18/23/28/33/38 C3.2 J3.2 J4.2 C1.2 C2.2 Q1.2(S) R2.2 D1.K
 DRAIN : J2.2 Q1.3(D)
 GATE  : Q1.1(G) R1.1 R2.1
-STROBE: J8.10 R1.2
+STB_C : J5.1 R5.1 (camera STROB+, photocoupler collector)
+STB_E : J5.2 R4.1 (camera STROB-, photocoupler emitter)
+DRV   : R4.2 R1.2
 LED_A : R3.2 D1.A
