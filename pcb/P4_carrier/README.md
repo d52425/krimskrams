@@ -94,5 +94,6 @@ Waveshare ESP32-P4-POE-ETH（SKU 32088）を載せるキャリア基板。ノー
 - `P4_carrier.kicad_pro` から開くこと（プロジェクトローカルのライブラリテーブルを使うため）
 - `custom.pretty/` … J8・SJ1・F1・J2・LH1（脚逃げ穴）・テストポイント・メザニンピン（J3/J4）の自作フットプリント
 - `build_design.py` … 回路図＋基板の生成スクリプト（KiCad 同梱 python で実行）
+- `module_wiring.png` … モジュールごとの接続図（本基板を使うキャリア構成と、単体ストロボドライバ構成の2面。生成は `draw_module_wiring.py`）
 - `gerber/` … 製造用ガーバー一式（11ファイル＋ドリル＋job）
 - `preview_*` … 基板上面/下面・回路図のプレビュー
