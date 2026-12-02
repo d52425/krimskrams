@@ -373,11 +373,12 @@ wire(PP("J2", "1"), (102, 78))
 wire((102, 78), PP("Q1", "3"))
                   
 wire(PP("Q1", "2"), (84, 94)); labels.append(("GND", 84, 94))
-                                            
-wire(PP("Q1", "1"), PP("R1", "2"))
-wire(PP("R1", "1"), (52, 83.08))
+                                                                   
+                                                          
+wire(PP("Q1", "1"), PP("R1", "1"))
+wire(PP("R1", "2"), (52, 83.08))
 wire((52, 83.08), (52, 92)); labels.append(("DRV", 52, 92))
-wire((64, 83.08), PP("R1", "2"))
+wire((64, 83.08), PP("R1", "1"))
 wire((64, 83.08), PP("R2", "1")); junctions.append((64, 83.08))
 wire(PP("R2", "2"), (64, 102)); labels.append(("GND", 64, 102))
 
@@ -545,7 +546,7 @@ q1 = add_fp("Package_TO_SOT_SMD", "SOT-23",
 q1.Reference().SetPosition(pcbnew.VECTOR2I(MM(18.4), MM(20.6)))
 r1 = add_fp("Resistor_THT", "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
             "R1", VAL_OF["R1"], (11.19, 24.2), 0,
-            {"1": "DRV", "2": "GATE"})
+            {"1": "GATE", "2": "DRV"})
 r1.Reference().SetPosition(pcbnew.VECTOR2I(MM(21.2), MM(24.2)))
 r2 = add_fp("Resistor_THT", "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
             "R2", VAL_OF["R2"], (11.19, 27.9), 0,
@@ -606,19 +607,18 @@ track((23.5, 3.2), pad_pos(r3, "1"), 0.4, "STB_C", pcbnew.B_Cu)
 track(pad_pos(j1, "4"), (5.6, 29.3), 0.4, "STB_E", pcbnew.B_Cu)
 track((5.6, 29.3), (23.5, 29.3), 0.4, "STB_E", pcbnew.B_Cu)
 track((23.5, 29.3), pad_pos(r4, "2"), 0.4, "STB_E", pcbnew.B_Cu)
-                                                 
+                                                            
 track(pad_pos(r4, "1"), (21.8, 20.6), 0.4, "DRV", pcbnew.B_Cu)
 track((21.8, 20.6), (21.8, 22.9), 0.4, "DRV", pcbnew.B_Cu)
-track((21.8, 22.9), (11.19, 22.9), 0.4, "DRV", pcbnew.B_Cu)
-track((11.19, 22.9), pad_pos(r1, "1"), 0.4, "DRV", pcbnew.B_Cu)
+track((21.8, 22.9), (18.81, 22.9), 0.4, "DRV", pcbnew.B_Cu)
+track((18.81, 22.9), pad_pos(r1, "2"), 0.4, "DRV", pcbnew.B_Cu)
                                                                      
+                             
 q1g = pad_pos(q1, "1")
-r1p2 = pad_pos(r1, "2")
-track(r1p2, (12.9, 24.2), 0.4, "GATE")
-track((12.9, 24.2), (12.9, q1g[1]), 0.4, "GATE")
-track((12.9, q1g[1]), q1g, 0.4, "GATE")
-track((12.9, 24.2), (12.9, 27.9), 0.4, "GATE")
-track((12.9, 27.9), pad_pos(r2, "1"), 0.4, "GATE")
+r1p1 = pad_pos(r1, "1")
+track(r1p1, (11.19, q1g[1]), 0.4, "GATE")
+track((11.19, q1g[1]), q1g, 0.4, "GATE")
+track(r1p1, pad_pos(r2, "1"), 0.4, "GATE")
                     
 for p in [(28.5, 8), (1.8, 20.5)]:
     via(p, "GND")
@@ -735,8 +735,8 @@ with open(os.path.join(HERE, "netlist.txt"), "w") as f:
     f.write("+12V : J1.1 C1.1 C2.1 J2.2 R3.2\n")
     f.write("GND  : J1.2 C1.2 C2.2 Q1.2(S) R2.2\n")
     f.write("DRAIN: J2.1 Q1.3(D)\n")
-    f.write("GATE : Q1.1(G) R1.2 R2.1\n")
-    f.write("DRV  : R4.1 R1.1\n")
+    f.write("GATE : Q1.1(G) R1.1 R2.1\n")
+    f.write("DRV  : R4.1 R1.2\n")
     f.write("STB_C: J1.3 R3.1\n")
     f.write("STB_E: J1.4 R4.2\n")
 print("project written")
