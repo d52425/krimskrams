@@ -6,7 +6,7 @@
 	(property "Reference" "LH1"
 		(at -15 18.5 0)
 		(layer "F.SilkS")
-		(uuid "81cc4bbb-ef81-496c-90e3-b1a6b5de7d68")
+		(uuid "67dd3df9-0299-4345-806f-ed8d0bb6aafa")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17,7 +17,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "979c1e33-407c-469b-a425-0d6d8be3c13a")
+		(uuid "ec5535fd-39ca-4389-bfa9-1afb06924d00")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28,7 +28,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "bde06a4c-9908-45d6-90e0-167edfb1370e")
+		(uuid "9976fb2a-b721-4874-b8ce-a153c2be9848")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -39,7 +39,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "45d92b75-31c6-419f-b83d-f3b15e2329de")
+		(uuid "385f59bd-351c-4d95-9b84-41cd17eb3685")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -53,7 +53,7 @@
 		(drill 1.8)
 		(layers "*.Cu" "*.Mask")
 		(clearance 1)
-		(uuid "3bb1d82e-573d-443e-ae4c-d6e6c2dd7c92")
+		(uuid "63e37ae2-6ee7-49b2-8091-9dc58f482f5d")
 	)
 	(pad "" np_thru_hole circle
 		(at -25.5 23)
@@ -61,7 +61,7 @@
 		(drill 1.8)
 		(layers "*.Cu" "*.Mask")
 		(clearance 1)
-		(uuid "6176265f-a5a4-4bbe-aaee-4a15acb92b00")
+		(uuid "b442b04f-c730-442b-b461-b9bef5a77535")
 	)
 	(pad "" np_thru_hole circle
 		(at -17.54 3)
@@ -69,7 +69,7 @@
 		(drill 1.8)
 		(layers "*.Cu" "*.Mask")
 		(clearance 1)
-		(uuid "9d3badcb-d1bb-4552-aade-ea7f2cd54885")
+		(uuid "4707bfbe-e433-4697-8d16-8af90acf6f38")
 	)
 	(pad "" np_thru_hole circle
 		(at -15 3)
@@ -77,7 +77,7 @@
 		(drill 1.8)
 		(layers "*.Cu" "*.Mask")
 		(clearance 1)
-		(uuid "1d45f5f1-6657-489e-92a0-94670d0a8474")
+		(uuid "77130154-5374-4548-bbff-846aac960418")
 	)
 	(pad "" np_thru_hole circle
 		(at -12.46 3)
@@ -85,7 +85,7 @@
 		(drill 1.8)
 		(layers "*.Cu" "*.Mask")
 		(clearance 1)
-		(uuid "b98e9549-2852-4f4b-a2a2-09d4c2a8506a")
+		(uuid "8f2a132c-f3be-41eb-936d-8bf97ead5bb5")
 	)
 	(pad "" np_thru_hole circle
 		(at -4.5 20.5)
@@ -93,7 +93,7 @@
 		(drill 1.8)
 		(layers "*.Cu" "*.Mask")
 		(clearance 1)
-		(uuid "19ce2d43-9f19-4538-995f-900fb3337aee")
+		(uuid "9aaecd24-c9d6-46f4-bd08-16ff056186ff")
 	)
 	(pad "" np_thru_hole circle
 		(at -4.5 23)
@@ -101,7 +101,7 @@
 		(drill 1.8)
 		(layers "*.Cu" "*.Mask")
 		(clearance 1)
-		(uuid "5acf96dc-303c-4faa-bcd0-aa6d402ffbf8")
+		(uuid "23469d55-c269-40a7-98b0-bc9df97055dd")
 	)
 	(embedded_fonts no)
 )

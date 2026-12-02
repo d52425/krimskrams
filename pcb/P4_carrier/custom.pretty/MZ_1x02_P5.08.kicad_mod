@@ -6,7 +6,7 @@
 	(property "Reference" "J4"
 		(at -7 -2.5 0)
 		(layer "F.SilkS")
-		(uuid "6a2d01cd-a641-481a-b397-c89b974f5f8f")
+		(uuid "a9955f3e-02f4-46fa-8fba-fdc59683e1c8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17,7 +17,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e28f9180-c5e9-4ae8-9bae-618e874165db")
+		(uuid "7646dcee-0a2f-411d-9284-295407a89629")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28,7 +28,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "94b4954e-0091-43b8-a344-51b01389345d")
+		(uuid "d7c7da0e-0201-4785-9383-dd38ec522e97")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -39,7 +39,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d8286a42-06b5-4ff6-9dd4-2789ef210f42")
+		(uuid "56d3e2d2-e290-49b7-83e9-cdb1f498228b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -55,7 +55,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "88ac4f3d-14ce-4937-ae55-e937e46107b5")
+		(uuid "a30a62b1-eda9-4823-96ee-96c22b28e403")
 	)
 	(fp_line
 		(start -1.8 1.8)
@@ -65,7 +65,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "7d9175c2-ee55-4085-a68b-6a0fd3221b3e")
+		(uuid "e2d95791-8d0d-4c10-8a1a-4091960fca13")
 	)
 	(fp_line
 		(start 1.8 -6.88)
@@ -75,7 +75,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "f4cddcae-7fb3-4188-b9e4-3d7ed302759f")
+		(uuid "8c86a213-3303-4d37-b215-9b8c29006b7f")
 	)
 	(fp_line
 		(start 1.8 1.8)
@@ -85,7 +85,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "3808fd70-0c8a-4383-a389-805469542a27")
+		(uuid "180d9e65-bcb5-4a79-bae7-4afd9d05f3b5")
 	)
 	(pad "1" thru_hole circle
 		(at 0 0)
@@ -93,7 +93,7 @@
 		(drill 1.5)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "7ab02be5-07db-4fa9-a00a-f02ef4a39c8e")
+		(uuid "b88f7fe4-4fdc-46f8-8059-bbf75658742f")
 	)
 	(pad "2" thru_hole circle
 		(at 0 -5.08)
@@ -101,7 +101,7 @@
 		(drill 1.5)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "e96cd0ea-1a2c-41cd-80a4-aeed3de0010c")
+		(uuid "1497aabd-d393-44c1-9fd6-4527d2b1799d")
 	)
 	(embedded_fonts no)
 )

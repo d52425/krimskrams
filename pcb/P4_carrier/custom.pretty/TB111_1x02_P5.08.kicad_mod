@@ -6,7 +6,7 @@
 	(property "Reference" "J2"
 		(at -5.5 -8.8 0)
 		(layer "F.SilkS")
-		(uuid "47b56208-0a67-4940-b4b5-a611a2e3e3ca")
+		(uuid "e5c89479-0d68-408a-a8a3-958aabbf1bd7")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -17,7 +17,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "34798d6c-75a5-4c50-a0e2-105169a3e562")
+		(uuid "077356b9-b350-459c-9321-ab8f794458ea")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -28,7 +28,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "daf02be7-9f56-4c64-a19d-5b848451b3ca")
+		(uuid "d6156d51-dd1c-4bcf-9ee2-761ef7d26fa4")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -39,7 +39,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "a0c71a07-9ea6-4838-8f30-6300348774a4")
+		(uuid "cedfab04-1935-42c4-a8b7-8cc6333e1457")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -55,7 +55,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "05209a85-ee13-4863-9e5a-113e78afac6a")
+		(uuid "668d3bc1-35a4-44ce-bb7a-f22cd35be6ee")
 	)
 	(fp_line
 		(start -7.5 2.6)
@@ -65,7 +65,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "11faf8c0-0c98-4cdb-bd3f-8badd087244b")
+		(uuid "f406d731-50d6-44d1-b7b4-43cdea5b1618")
 	)
 	(fp_line
 		(start 3.5 -7.68)
@@ -75,7 +75,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "0a3f5220-1cab-4a4f-9d52-10369522803d")
+		(uuid "77ea5069-b99f-4382-962d-0b9b5ad98b52")
 	)
 	(fp_line
 		(start 3.5 2.6)
@@ -85,7 +85,7 @@
 			(type default)
 		)
 		(layer "F.CrtYd")
-		(uuid "8d11b5a2-5aff-4a02-b469-5118b5b9f39a")
+		(uuid "a54f1f00-c4b2-4bbd-97cc-3f92e8ebfa96")
 	)
 	(pad "1" thru_hole circle
 		(at 0 0)
@@ -93,7 +93,7 @@
 		(drill 1.4)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "b8163324-b0d4-446a-b800-ef4c7ed6c20a")
+		(uuid "83c743a3-d8d0-4f1f-bfc1-0ef2a48617c8")
 	)
 	(pad "2" thru_hole circle
 		(at 0 -5.08)
@@ -101,7 +101,7 @@
 		(drill 1.4)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "f80592ed-941a-439a-a096-5813a69f949d")
+		(uuid "017521a2-325b-4014-9500-e11cf4515f4c")
 	)
 	(embedded_fonts no)
 )
